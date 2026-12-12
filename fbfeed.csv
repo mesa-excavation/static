@@ -1,44 +1,4 @@
 id;title;description;gender;age_group;availability;inventory;condition;price;sale_price;link;mobile_link;image_link;brand;size;product_type;item_group_id;custom_label_0;custom_label_1;custom_label_2;custom_label_3;applink.ios_url;applink.ios_app_store_id;applink.ios_app_name
-fc44f77b-199c-4bd9-b44b-7295943f783e;Timberland Ботинки;Цвет: черный. Сезон: демисезон, зима.;men;adult;in stock;40;new;5199.00 TJS;;https://l.hayamm.com/product/48EBDED082;https://l.hayamm.com/product/48EBDED082;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/48EBDED082-0.jpg?v11-1796843797;Timberland;size: one size;Ботинки;48EBDED082;48EBDED082;5199 TJS;preorder;;https://l.hayamm.com/product/48EBDED082;6449465241;HAYAMM
-b24bbdc8-3c21-4f84-b032-d856edb43031;Timberland Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;60;new;4899.00 TJS;;https://l.hayamm.com/product/7B44EC90B5;https://l.hayamm.com/product/7B44EC90B5;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/7B44EC90B5-0.jpg?v11-1796843790;Timberland;size: one size;Ботинки;7B44EC90B5;7B44EC90B5;4899 TJS;preorder;;https://l.hayamm.com/product/7B44EC90B5;6449465241;HAYAMM
-9b8a219b-a151-49a4-82ff-d782b99148f8;Timberland Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;20;new;3999.00 TJS;;https://l.hayamm.com/product/8FDAF8EBCF;https://l.hayamm.com/product/8FDAF8EBCF;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/8FDAF8EBCF-0.jpg?v11-1796843773;Timberland;size: one size;Ботинки;8FDAF8EBCF;8FDAF8EBCF;3999 TJS;preorder;;https://l.hayamm.com/product/8FDAF8EBCF;6449465241;HAYAMM
-e74dabd7-6809-42fd-b3cc-2487feb9f275;Tommy Hilfiger Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;70;new;3999.00 TJS;;https://l.hayamm.com/product/0C90353E9A;https://l.hayamm.com/product/0C90353E9A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/0C90353E9A-0.jpg?v11-1796843765;Tommy Hilfiger;size: one size;Ботинки;0C90353E9A;0C90353E9A;3999 TJS;preorder;;https://l.hayamm.com/product/0C90353E9A;6449465241;HAYAMM
-10a147db-dcc6-4370-a557-0d6179410e4f;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: демисезон, зима.;men;adult;in stock;50;new;3949.00 TJS;;https://l.hayamm.com/product/22247A03FA;https://l.hayamm.com/product/22247A03FA;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/22247A03FA-0.jpg?v11-1796843756;Tommy Hilfiger;size: one size;Ботинки;22247A03FA;22247A03FA;3949 TJS;preorder;;https://l.hayamm.com/product/22247A03FA;6449465241;HAYAMM
-f91ff1da-a66a-4350-b09d-6712d43e6fe6;Tommy Hilfiger Ботинки;Цвет: синий. Сезон: демисезон.;men;adult;in stock;20;new;3699.00 TJS;;https://l.hayamm.com/product/1A3EA39B67;https://l.hayamm.com/product/1A3EA39B67;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/1A3EA39B67-0.jpg?v11-1796843749;Tommy Hilfiger;size: one size;Ботинки;1A3EA39B67;1A3EA39B67;3699 TJS;preorder;;https://l.hayamm.com/product/1A3EA39B67;6449465241;HAYAMM
-c5e8fbde-c283-42bb-927d-eeaeb1a44e04;Timberland Ботинки трекинговые;Цвет: бежевый. Сезон: зима, демисезон.;men;adult;in stock;40;new;3599.00 TJS;;https://l.hayamm.com/product/051120BC7C;https://l.hayamm.com/product/051120BC7C;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/051120BC7C-0.jpg?v11-1796843743;Timberland;size: one size;Ботинки;051120BC7C;051120BC7C;3599 TJS;preorder;;https://l.hayamm.com/product/051120BC7C;6449465241;HAYAMM
-1ade8251-5266-45ac-8569-be39b98b6b0a;Timberland Ботинки;Цвет: черный.;men;adult;in stock;30;new;3599.00 TJS;;https://l.hayamm.com/product/F1E8E6E7AA;https://l.hayamm.com/product/F1E8E6E7AA;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F1E8E6E7AA-0.jpg?v11-1796843734;Timberland;size: one size;Ботинки;F1E8E6E7AA;F1E8E6E7AA;3599 TJS;preorder;;https://l.hayamm.com/product/F1E8E6E7AA;6449465241;HAYAMM
-27eeb4b2-0d74-428d-9273-2cdeb3334290;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;30;new;3499.00 TJS;;https://l.hayamm.com/product/F80D637C68;https://l.hayamm.com/product/F80D637C68;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F80D637C68-0.jpg?v11-1796843727;Timberland;size: one size;Ботинки;F80D637C68;F80D637C68;3499 TJS;preorder;;https://l.hayamm.com/product/F80D637C68;6449465241;HAYAMM
-1f021ec8-dab8-4963-a9b1-53934e505c4a;Timberland Ботинки;Цвет: серый. Сезон: демисезон, зима.;men;adult;in stock;20;new;3399.00 TJS;;https://l.hayamm.com/product/E3873251BD;https://l.hayamm.com/product/E3873251BD;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E3873251BD-0.jpg?v11-1796843719;Timberland;size: one size;Ботинки;E3873251BD;E3873251BD;3399 TJS;preorder;;https://l.hayamm.com/product/E3873251BD;6449465241;HAYAMM
-2fc3ae29-a3b1-4312-a6f3-6051710aa4f0;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: демисезон.;men;adult;in stock;20;new;3349.00 TJS;;https://l.hayamm.com/product/E6EB36185B;https://l.hayamm.com/product/E6EB36185B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E6EB36185B-0.jpg?v11-1796843710;Tommy Hilfiger;size: one size;Ботинки;E6EB36185B;E6EB36185B;3349 TJS;preorder;;https://l.hayamm.com/product/E6EB36185B;6449465241;HAYAMM
-6c74d0bf-202c-40b0-9c7a-53f308401644;Fila Ботинки;Цвет: черный. Сезон: зима.;men;adult;in stock;60;new;1699.00 TJS;;https://l.hayamm.com/product/9752383DB2;https://l.hayamm.com/product/9752383DB2;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/9752383DB2-0.jpg?v11-1796843703;Fila;size: one size;Ботинки;9752383DB2;9752383DB2;1699 TJS;preorder;;https://l.hayamm.com/product/9752383DB2;6449465241;HAYAMM
-d883107c-a993-479b-b1bf-d747cc193ba3;Timberland Ботинки;Цвет: серый. Сезон: зима, демисезон.;men;adult;in stock;20;new;3549.00 TJS;;https://l.hayamm.com/product/92A50682C8;https://l.hayamm.com/product/92A50682C8;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/92A50682C8-0.jpg?v11-1796761202;Timberland;size: one size;Ботинки;92A50682C8;92A50682C8;3549 TJS;preorder;;https://l.hayamm.com/product/92A50682C8;6449465241;HAYAMM
-3e18ade2-c1e3-41dd-851e-1b567b3b7c03;Timberland Ботинки;Цвет: черный. Сезон: демисезон.;men;adult;in stock;20;new;4049.00 TJS;;https://l.hayamm.com/product/43A0E09FAF;https://l.hayamm.com/product/43A0E09FAF;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/43A0E09FAF-0.jpg?v11-1796761192;Timberland;size: one size;Ботинки;43A0E09FAF;43A0E09FAF;4049 TJS;preorder;;https://l.hayamm.com/product/43A0E09FAF;6449465241;HAYAMM
-f755b0b7-4ebf-4f56-8da8-7c905aa77f0a;Timberland Ботинки;Цвет: зеленый. Сезон: зима, демисезон.;men;adult;in stock;20;new;3149.00 TJS;;https://l.hayamm.com/product/BC943BB6D9;https://l.hayamm.com/product/BC943BB6D9;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/BC943BB6D9-0.jpg?v11-1796761176;Timberland;size: one size;Ботинки;BC943BB6D9;BC943BB6D9;3149 TJS;preorder;;https://l.hayamm.com/product/BC943BB6D9;6449465241;HAYAMM
-9abe9090-7105-439c-9fa0-518724918d71;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;40;new;4399.00 TJS;;https://l.hayamm.com/product/68FD2BE78C;https://l.hayamm.com/product/68FD2BE78C;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/68FD2BE78C-0.jpg?v11-1796761139;Timberland;size: one size;Ботинки;68FD2BE78C;68FD2BE78C;4399 TJS;preorder;;https://l.hayamm.com/product/68FD2BE78C;6449465241;HAYAMM
-33354556-51d3-41de-8788-dec5a69ce4fb;Timberland Ботинки;Цвет: желтый. Сезон: демисезон.;men;adult;in stock;20;new;2699.00 TJS;;https://l.hayamm.com/product/28638F83E3;https://l.hayamm.com/product/28638F83E3;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/28638F83E3-0.jpg?v11-1796761118;Timberland;size: one size;Ботинки;28638F83E3;28638F83E3;2699 TJS;preorder;;https://l.hayamm.com/product/28638F83E3;6449465241;HAYAMM
-bdce90b4-8833-4de4-a688-21573602cabc;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;20;new;4049.00 TJS;;https://l.hayamm.com/product/E3A1DDAE87;https://l.hayamm.com/product/E3A1DDAE87;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E3A1DDAE87-0.jpg?v11-1796761112;Timberland;size: one size;Ботинки;E3A1DDAE87;E3A1DDAE87;4049 TJS;preorder;;https://l.hayamm.com/product/E3A1DDAE87;6449465241;HAYAMM
-024f34b4-b78e-4ab4-9ec3-e2eb7cc1f8ee;Timberland Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;40;new;3499.00 TJS;;https://l.hayamm.com/product/E448CF03F0;https://l.hayamm.com/product/E448CF03F0;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E448CF03F0-0.jpg?v11-1796761103;Timberland;size: one size;Ботинки;E448CF03F0;E448CF03F0;3499 TJS;preorder;;https://l.hayamm.com/product/E448CF03F0;6449465241;HAYAMM
-1d9147d4-dc48-431a-854a-1f9bd48b7a94;Timberland Ботинки;Цвет: коричневый. Сезон: зима.;men;adult;in stock;80;new;4899.00 TJS;;https://l.hayamm.com/product/E45F1EC5E3;https://l.hayamm.com/product/E45F1EC5E3;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E45F1EC5E3-0.jpg?v11-1796761095;Timberland;size: one size;Ботинки;E45F1EC5E3;E45F1EC5E3;4899 TJS;preorder;;https://l.hayamm.com/product/E45F1EC5E3;6449465241;HAYAMM
-d2fc9cba-e579-49a4-a604-7d3df8a99081;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;40;new;5749.00 TJS;;https://l.hayamm.com/product/C78F60DEC5;https://l.hayamm.com/product/C78F60DEC5;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C78F60DEC5-0.jpg?v11-1796761077;Timberland;size: one size;Ботинки;C78F60DEC5;C78F60DEC5;5749 TJS;preorder;;https://l.hayamm.com/product/C78F60DEC5;6449465241;HAYAMM
-79f285d5-ad42-48c7-9079-84b2bd5db552;Timberland Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;30;new;5799.00 TJS;;https://l.hayamm.com/product/D30B7A6F28;https://l.hayamm.com/product/D30B7A6F28;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/D30B7A6F28-0.jpg?v11-1796761068;Timberland;size: one size;Ботинки;D30B7A6F28;D30B7A6F28;5799 TJS;preorder;;https://l.hayamm.com/product/D30B7A6F28;6449465241;HAYAMM
-fbe1e748-207a-4a48-9013-2f0fcf5a950f;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;40;new;3949.00 TJS;;https://l.hayamm.com/product/C7A9F6A746;https://l.hayamm.com/product/C7A9F6A746;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C7A9F6A746-0.jpg?v11-1796761057;Timberland;size: one size;Ботинки;C7A9F6A746;C7A9F6A746;3949 TJS;preorder;;https://l.hayamm.com/product/C7A9F6A746;6449465241;HAYAMM
-1b7aa51c-f290-4b22-9338-5391a9e4cec4;Timberland Ботинки;Цвет: коричневый. Сезон: демисезон, зима.;men;adult;in stock;60;new;3999.00 TJS;;https://l.hayamm.com/product/078AEF22EF;https://l.hayamm.com/product/078AEF22EF;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/078AEF22EF-0.jpg?v11-1796761037;Timberland;size: one size;Ботинки;078AEF22EF;078AEF22EF;3999 TJS;preorder;;https://l.hayamm.com/product/078AEF22EF;6449465241;HAYAMM
-6a8015ac-c666-4064-a8f5-a21ceddf8c63;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;80;new;5399.00 TJS;;https://l.hayamm.com/product/7F07FDFB1E;https://l.hayamm.com/product/7F07FDFB1E;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/7F07FDFB1E-0.jpg?v11-1796761026;Timberland;size: one size;Ботинки;7F07FDFB1E;7F07FDFB1E;5399 TJS;preorder;;https://l.hayamm.com/product/7F07FDFB1E;6449465241;HAYAMM
-6c6d64c2-c16a-4534-a7a3-77a89e0a80c9;Timberland Ботинки;Цвет: синий. Сезон: зима.;men;adult;in stock;30;new;3449.00 TJS;;https://l.hayamm.com/product/777D184F54;https://l.hayamm.com/product/777D184F54;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/777D184F54-0.jpg?v11-1796761017;Timberland;size: one size;Ботинки;777D184F54;777D184F54;3449 TJS;preorder;;https://l.hayamm.com/product/777D184F54;6449465241;HAYAMM
-308bb902-1828-4481-a6e0-cc69eb4390bc;Timberland Ботинки;Цвет: бежевый. Сезон: зима, демисезон.;men;adult;in stock;40;new;3249.00 TJS;;https://l.hayamm.com/product/57C2C831CB;https://l.hayamm.com/product/57C2C831CB;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/57C2C831CB-0.jpg?v11-1796761010;Timberland;size: one size;Ботинки;57C2C831CB;57C2C831CB;3249 TJS;preorder;;https://l.hayamm.com/product/57C2C831CB;6449465241;HAYAMM
-5613835f-070a-4f91-8582-b9a253fc1c94;Timberland Ботинки трекинговые;Цвет: коричневый. Сезон: демисезон, зима.;men;adult;in stock;20;new;3649.00 TJS;;https://l.hayamm.com/product/DC923B43D8;https://l.hayamm.com/product/DC923B43D8;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/DC923B43D8-0.jpg?v11-1796760998;Timberland;size: one size;Ботинки;DC923B43D8;DC923B43D8;3649 TJS;preorder;;https://l.hayamm.com/product/DC923B43D8;6449465241;HAYAMM
-4ddce0a3-8871-4587-b020-156ed3ba82e2;Timberland Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;20;new;3649.00 TJS;;https://l.hayamm.com/product/F897E783C3;https://l.hayamm.com/product/F897E783C3;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F897E783C3-0.jpg?v11-1796760980;Timberland;size: one size;Ботинки;F897E783C3;F897E783C3;3649 TJS;preorder;;https://l.hayamm.com/product/F897E783C3;6449465241;HAYAMM
-1a1b1fd4-2b9e-4428-accd-d5bc09a1a14f;Timberland Ботинки;Цвет: хаки. Сезон: демисезон.;men;adult;in stock;50;new;3349.00 TJS;;https://l.hayamm.com/product/83808ACE7A;https://l.hayamm.com/product/83808ACE7A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/83808ACE7A-0.jpg?v11-1796760972;Timberland;size: one size;Ботинки;83808ACE7A;83808ACE7A;3349 TJS;preorder;;https://l.hayamm.com/product/83808ACE7A;6449465241;HAYAMM
-64b04d51-781f-4b7b-b014-7b9bc57c922d;Tommy Hilfiger Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;40;new;3299.00 TJS;;https://l.hayamm.com/product/F1208895AF;https://l.hayamm.com/product/F1208895AF;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F1208895AF-0.jpg?v11-1796760964;Tommy Hilfiger;size: one size;Ботинки;F1208895AF;F1208895AF;3299 TJS;preorder;;https://l.hayamm.com/product/F1208895AF;6449465241;HAYAMM
-0fd6eebd-bbe6-44be-88bb-97ab33743902;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;60;new;2899.00 TJS;;https://l.hayamm.com/product/3D37FCC635;https://l.hayamm.com/product/3D37FCC635;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/3D37FCC635-0.jpg?v11-1796760955;Tommy Hilfiger;size: one size;Ботинки;3D37FCC635;3D37FCC635;2899 TJS;preorder;;https://l.hayamm.com/product/3D37FCC635;6449465241;HAYAMM
-602313bb-eaf9-409f-a451-0dc99d5d6efa;Timberland Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;30;new;2649.00 TJS;;https://l.hayamm.com/product/CC51583C26;https://l.hayamm.com/product/CC51583C26;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/CC51583C26-0.jpg?v11-1796760946;Timberland;size: one size;Ботинки;CC51583C26;CC51583C26;2649 TJS;preorder;;https://l.hayamm.com/product/CC51583C26;6449465241;HAYAMM
-e44037eb-17b5-4b8c-bbde-0a09a1e7d5ff;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;40;new;2749.00 TJS;;https://l.hayamm.com/product/E90720FAB9;https://l.hayamm.com/product/E90720FAB9;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E90720FAB9-0.jpg?v11-1796760936;Tommy Hilfiger;size: one size;Ботинки;E90720FAB9;E90720FAB9;2749 TJS;preorder;;https://l.hayamm.com/product/E90720FAB9;6449465241;HAYAMM
-3010a5ab-1c12-4941-962b-7f1bf6d3a1b8;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: демисезон.;men;adult;in stock;40;new;3649.00 TJS;;https://l.hayamm.com/product/16C0A7F963;https://l.hayamm.com/product/16C0A7F963;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/16C0A7F963-0.jpg?v11-1796760927;Tommy Hilfiger;size: one size;Ботинки;16C0A7F963;16C0A7F963;3649 TJS;preorder;;https://l.hayamm.com/product/16C0A7F963;6449465241;HAYAMM
-974ee883-2f72-45aa-a028-cb38b4e04534;Fila Кроссовки трекинговые;Цвет: зеленый. Сезон: зима, демисезон.;men;adult;in stock;60;new;1099.00 TJS;;https://l.hayamm.com/product/F48D121A4B;https://l.hayamm.com/product/F48D121A4B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F48D121A4B-0.jpg?v11-1796760917;Fila;size: one size;Ботинки;F48D121A4B;F48D121A4B;1099 TJS;preorder;;https://l.hayamm.com/product/F48D121A4B;6449465241;HAYAMM
-b51191e3-b006-445c-8742-c5d9f4e9a06f;U.S. Polo Assn. Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;40;new;2349.00 TJS;;https://l.hayamm.com/product/B41D3154C5;https://l.hayamm.com/product/B41D3154C5;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/B41D3154C5-0.jpg?v11-1796760909;U.S. Polo Assn.;size: one size;Ботинки;B41D3154C5;B41D3154C5;2349 TJS;preorder;;https://l.hayamm.com/product/B41D3154C5;6449465241;HAYAMM
-182c6f85-e0f1-472b-83e4-48773a34cd6e;U.S. Polo Assn. Ботинки;Цвет: черный. Сезон: демисезон.;men;adult;in stock;40;new;2349.00 TJS;;https://l.hayamm.com/product/0F54369207;https://l.hayamm.com/product/0F54369207;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/0F54369207-0.jpg?v11-1796760900;U.S. Polo Assn.;size: one size;Ботинки;0F54369207;0F54369207;2349 TJS;preorder;;https://l.hayamm.com/product/0F54369207;6449465241;HAYAMM
-98e0756e-1916-4d39-ba64-337d4510ccda;Tommy Hilfiger Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;60;new;2949.00 TJS;;https://l.hayamm.com/product/51263B1A8A;https://l.hayamm.com/product/51263B1A8A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/51263B1A8A-0.jpg?v11-1796760890;Tommy Hilfiger;size: one size;Ботинки;51263B1A8A;51263B1A8A;2949 TJS;preorder;;https://l.hayamm.com/product/51263B1A8A;6449465241;HAYAMM
-2e7ae5df-26fc-4d03-9e3b-4d8f8e2df873;U.S. Polo Assn. Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;20;new;2349.00 TJS;;https://l.hayamm.com/product/9B85252594;https://l.hayamm.com/product/9B85252594;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/9B85252594-0.jpg?v11-1796760882;U.S. Polo Assn.;size: one size;Ботинки;9B85252594;9B85252594;2349 TJS;preorder;;https://l.hayamm.com/product/9B85252594;6449465241;HAYAMM
 bca1ba95-80ca-4a2c-83d1-d5f0d45e1b79;Boss Бейсболка;"Стильная мужская кепка BOSS с классическим дизайном и белым контрастным логотипом. Изготовлена из 100% высококачественной хлопковой саржи с нанесенной окантовкой и удобной застежкой на металлическую пряжку. Идеально подходит для повседневных образов.
 
 Цвет: тёмно-синий
@@ -52,6 +12,18 @@ f43f1c14-c7c7-4829-bdc5-631d5d4f1d98;Boss Кроссовки;"Цвет: Черн
 ada43c10-620e-43c9-b1bb-141f28939816;Tommy Hilfiger Свитшот;Цвет: черный.;men;adult;in stock;20;new;2099.00 TJS;;https://l.hayamm.com/product/A0CAD56F1E;https://l.hayamm.com/product/A0CAD56F1E;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/A0CAD56F1E-0.jpg?v11-1796913569;Tommy Hilfiger;size: one size;Свитшоты;A0CAD56F1E;A0CAD56F1E;2099 TJS;preorder;;https://l.hayamm.com/product/A0CAD56F1E;6449465241;HAYAMM
 f284fc49-fd5f-4a04-b395-e98ff48336b4;U.S. Polo Assn. Свитшот;Цвет: коричневый.;men;adult;in stock;40;new;1199.00 TJS;;https://l.hayamm.com/product/B98AB3CA0A;https://l.hayamm.com/product/B98AB3CA0A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/B98AB3CA0A-0.jpg?v11-1796913556;U.S. Polo Assn.;size: one size;Свитшоты;B98AB3CA0A;B98AB3CA0A;1199 TJS;preorder;;https://l.hayamm.com/product/B98AB3CA0A;6449465241;HAYAMM
 38f63258-acf8-479d-93cc-2c6204663484;U.S. Polo Assn. Свитшот;Цвет: голубой.;men;adult;in stock;50;new;1049.00 TJS;;https://l.hayamm.com/product/DA0C238B31;https://l.hayamm.com/product/DA0C238B31;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/DA0C238B31-0.jpg?v11-1796913544;U.S. Polo Assn.;size: one size;Свитшоты;DA0C238B31;DA0C238B31;1049 TJS;preorder;;https://l.hayamm.com/product/DA0C238B31;6449465241;HAYAMM
+fc44f77b-199c-4bd9-b44b-7295943f783e;Timberland Ботинки;Цвет: черный. Сезон: демисезон, зима.;men;adult;in stock;40;new;5199.00 TJS;;https://l.hayamm.com/product/48EBDED082;https://l.hayamm.com/product/48EBDED082;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/48EBDED082-0.jpg?v11-1796843797;Timberland;size: one size;Ботинки;48EBDED082;48EBDED082;5199 TJS;preorder;;https://l.hayamm.com/product/48EBDED082;6449465241;HAYAMM
+b24bbdc8-3c21-4f84-b032-d856edb43031;Timberland Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;60;new;4899.00 TJS;;https://l.hayamm.com/product/7B44EC90B5;https://l.hayamm.com/product/7B44EC90B5;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/7B44EC90B5-0.jpg?v11-1796843790;Timberland;size: one size;Ботинки;7B44EC90B5;7B44EC90B5;4899 TJS;preorder;;https://l.hayamm.com/product/7B44EC90B5;6449465241;HAYAMM
+9b8a219b-a151-49a4-82ff-d782b99148f8;Timberland Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;20;new;3999.00 TJS;;https://l.hayamm.com/product/8FDAF8EBCF;https://l.hayamm.com/product/8FDAF8EBCF;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/8FDAF8EBCF-0.jpg?v11-1796843773;Timberland;size: one size;Ботинки;8FDAF8EBCF;8FDAF8EBCF;3999 TJS;preorder;;https://l.hayamm.com/product/8FDAF8EBCF;6449465241;HAYAMM
+e74dabd7-6809-42fd-b3cc-2487feb9f275;Tommy Hilfiger Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;70;new;3999.00 TJS;;https://l.hayamm.com/product/0C90353E9A;https://l.hayamm.com/product/0C90353E9A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/0C90353E9A-0.jpg?v11-1796843765;Tommy Hilfiger;size: one size;Ботинки;0C90353E9A;0C90353E9A;3999 TJS;preorder;;https://l.hayamm.com/product/0C90353E9A;6449465241;HAYAMM
+10a147db-dcc6-4370-a557-0d6179410e4f;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: демисезон, зима.;men;adult;in stock;50;new;3949.00 TJS;;https://l.hayamm.com/product/22247A03FA;https://l.hayamm.com/product/22247A03FA;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/22247A03FA-0.jpg?v11-1796843756;Tommy Hilfiger;size: one size;Ботинки;22247A03FA;22247A03FA;3949 TJS;preorder;;https://l.hayamm.com/product/22247A03FA;6449465241;HAYAMM
+f91ff1da-a66a-4350-b09d-6712d43e6fe6;Tommy Hilfiger Ботинки;Цвет: синий. Сезон: демисезон.;men;adult;in stock;20;new;3699.00 TJS;;https://l.hayamm.com/product/1A3EA39B67;https://l.hayamm.com/product/1A3EA39B67;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/1A3EA39B67-0.jpg?v11-1796843749;Tommy Hilfiger;size: one size;Ботинки;1A3EA39B67;1A3EA39B67;3699 TJS;preorder;;https://l.hayamm.com/product/1A3EA39B67;6449465241;HAYAMM
+c5e8fbde-c283-42bb-927d-eeaeb1a44e04;Timberland Ботинки трекинговые;Цвет: бежевый. Сезон: зима, демисезон.;men;adult;in stock;40;new;3599.00 TJS;;https://l.hayamm.com/product/051120BC7C;https://l.hayamm.com/product/051120BC7C;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/051120BC7C-0.jpg?v11-1796843743;Timberland;size: one size;Ботинки;051120BC7C;051120BC7C;3599 TJS;preorder;;https://l.hayamm.com/product/051120BC7C;6449465241;HAYAMM
+1ade8251-5266-45ac-8569-be39b98b6b0a;Timberland Ботинки;Цвет: черный.;men;adult;in stock;30;new;3599.00 TJS;;https://l.hayamm.com/product/F1E8E6E7AA;https://l.hayamm.com/product/F1E8E6E7AA;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F1E8E6E7AA-0.jpg?v11-1796843734;Timberland;size: one size;Ботинки;F1E8E6E7AA;F1E8E6E7AA;3599 TJS;preorder;;https://l.hayamm.com/product/F1E8E6E7AA;6449465241;HAYAMM
+27eeb4b2-0d74-428d-9273-2cdeb3334290;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;30;new;3499.00 TJS;;https://l.hayamm.com/product/F80D637C68;https://l.hayamm.com/product/F80D637C68;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F80D637C68-0.jpg?v11-1796843727;Timberland;size: one size;Ботинки;F80D637C68;F80D637C68;3499 TJS;preorder;;https://l.hayamm.com/product/F80D637C68;6449465241;HAYAMM
+1f021ec8-dab8-4963-a9b1-53934e505c4a;Timberland Ботинки;Цвет: серый. Сезон: демисезон, зима.;men;adult;in stock;20;new;3399.00 TJS;;https://l.hayamm.com/product/E3873251BD;https://l.hayamm.com/product/E3873251BD;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E3873251BD-0.jpg?v11-1796843719;Timberland;size: one size;Ботинки;E3873251BD;E3873251BD;3399 TJS;preorder;;https://l.hayamm.com/product/E3873251BD;6449465241;HAYAMM
+2fc3ae29-a3b1-4312-a6f3-6051710aa4f0;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: демисезон.;men;adult;in stock;20;new;3349.00 TJS;;https://l.hayamm.com/product/E6EB36185B;https://l.hayamm.com/product/E6EB36185B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E6EB36185B-0.jpg?v11-1796843710;Tommy Hilfiger;size: one size;Ботинки;E6EB36185B;E6EB36185B;3349 TJS;preorder;;https://l.hayamm.com/product/E6EB36185B;6449465241;HAYAMM
+6c74d0bf-202c-40b0-9c7a-53f308401644;Fila Ботинки;Цвет: черный. Сезон: зима.;men;adult;in stock;60;new;1699.00 TJS;;https://l.hayamm.com/product/9752383DB2;https://l.hayamm.com/product/9752383DB2;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/9752383DB2-0.jpg?v11-1796843703;Fila;size: one size;Ботинки;9752383DB2;9752383DB2;1699 TJS;preorder;;https://l.hayamm.com/product/9752383DB2;6449465241;HAYAMM
 b9fc4fa5-1bc0-4aec-9774-f04fc9be7173;Tommy Hilfiger Свитшот;Цвет: синий.;men;adult;in stock;30;new;3899.00 TJS;;https://l.hayamm.com/product/C6649CB179;https://l.hayamm.com/product/C6649CB179;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C6649CB179-0.jpg?v11-1796843696;Tommy Hilfiger;size: one size;Свитшоты;C6649CB179;C6649CB179;3899 TJS;preorder;;https://l.hayamm.com/product/C6649CB179;6449465241;HAYAMM
 06ea92ff-90e4-4f70-82f3-6064086d15e9;Tommy Hilfiger Свитшот;Цвет: серый.;men;adult;in stock;30;new;2749.00 TJS;;https://l.hayamm.com/product/C09C8BD6DD;https://l.hayamm.com/product/C09C8BD6DD;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C09C8BD6DD-0.jpg?v11-1796843630;Tommy Hilfiger;size: one size;Свитшоты;C09C8BD6DD;C09C8BD6DD;2749 TJS;preorder;;https://l.hayamm.com/product/C09C8BD6DD;6449465241;HAYAMM
 79e868ed-d342-4254-8163-46946420acd7;U.S. Polo Assn. Свитшот;Цвет: черный.;men;adult;in stock;60;new;1549.00 TJS;;https://l.hayamm.com/product/8BAF17EAD7;https://l.hayamm.com/product/8BAF17EAD7;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/8BAF17EAD7-0.jpg?v11-1796843482;U.S. Polo Assn.;size: one size;Свитшоты;8BAF17EAD7;8BAF17EAD7;1549 TJS;preorder;;https://l.hayamm.com/product/8BAF17EAD7;6449465241;HAYAMM
@@ -88,6 +60,34 @@ dc7a6c2e-ee4d-4744-8b02-8240d8ab5467;Boss Бейсболка;"Окунитесь
 Цвет: черный
 Состав: 100% хлопок
 Производство: Индия";men;adult;in stock;6;new;1049.00 TJS;;https://l.hayamm.com/product/C3825CE880;https://l.hayamm.com/product/C3825CE880;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C3825CE880-0.jpg?v11;Boss;size: one size;Бейсболки;C3825CE880;C3825CE880;1049 TJS;;;https://l.hayamm.com/product/C3825CE880;6449465241;HAYAMM
+d883107c-a993-479b-b1bf-d747cc193ba3;Timberland Ботинки;Цвет: серый. Сезон: зима, демисезон.;men;adult;in stock;20;new;3549.00 TJS;;https://l.hayamm.com/product/92A50682C8;https://l.hayamm.com/product/92A50682C8;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/92A50682C8-0.jpg?v11-1796761202;Timberland;size: one size;Ботинки;92A50682C8;92A50682C8;3549 TJS;preorder;;https://l.hayamm.com/product/92A50682C8;6449465241;HAYAMM
+3e18ade2-c1e3-41dd-851e-1b567b3b7c03;Timberland Ботинки;Цвет: черный. Сезон: демисезон.;men;adult;in stock;20;new;4049.00 TJS;;https://l.hayamm.com/product/43A0E09FAF;https://l.hayamm.com/product/43A0E09FAF;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/43A0E09FAF-0.jpg?v11-1796761192;Timberland;size: one size;Ботинки;43A0E09FAF;43A0E09FAF;4049 TJS;preorder;;https://l.hayamm.com/product/43A0E09FAF;6449465241;HAYAMM
+f755b0b7-4ebf-4f56-8da8-7c905aa77f0a;Timberland Ботинки;Цвет: зеленый. Сезон: зима, демисезон.;men;adult;in stock;20;new;3149.00 TJS;;https://l.hayamm.com/product/BC943BB6D9;https://l.hayamm.com/product/BC943BB6D9;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/BC943BB6D9-0.jpg?v11-1796761176;Timberland;size: one size;Ботинки;BC943BB6D9;BC943BB6D9;3149 TJS;preorder;;https://l.hayamm.com/product/BC943BB6D9;6449465241;HAYAMM
+9abe9090-7105-439c-9fa0-518724918d71;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;40;new;4399.00 TJS;;https://l.hayamm.com/product/68FD2BE78C;https://l.hayamm.com/product/68FD2BE78C;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/68FD2BE78C-0.jpg?v11-1796761139;Timberland;size: one size;Ботинки;68FD2BE78C;68FD2BE78C;4399 TJS;preorder;;https://l.hayamm.com/product/68FD2BE78C;6449465241;HAYAMM
+33354556-51d3-41de-8788-dec5a69ce4fb;Timberland Ботинки;Цвет: желтый. Сезон: демисезон.;men;adult;in stock;20;new;2699.00 TJS;;https://l.hayamm.com/product/28638F83E3;https://l.hayamm.com/product/28638F83E3;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/28638F83E3-0.jpg?v11-1796761118;Timberland;size: one size;Ботинки;28638F83E3;28638F83E3;2699 TJS;preorder;;https://l.hayamm.com/product/28638F83E3;6449465241;HAYAMM
+bdce90b4-8833-4de4-a688-21573602cabc;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;20;new;4049.00 TJS;;https://l.hayamm.com/product/E3A1DDAE87;https://l.hayamm.com/product/E3A1DDAE87;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E3A1DDAE87-0.jpg?v11-1796761112;Timberland;size: one size;Ботинки;E3A1DDAE87;E3A1DDAE87;4049 TJS;preorder;;https://l.hayamm.com/product/E3A1DDAE87;6449465241;HAYAMM
+024f34b4-b78e-4ab4-9ec3-e2eb7cc1f8ee;Timberland Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;40;new;3499.00 TJS;;https://l.hayamm.com/product/E448CF03F0;https://l.hayamm.com/product/E448CF03F0;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E448CF03F0-0.jpg?v11-1796761103;Timberland;size: one size;Ботинки;E448CF03F0;E448CF03F0;3499 TJS;preorder;;https://l.hayamm.com/product/E448CF03F0;6449465241;HAYAMM
+1d9147d4-dc48-431a-854a-1f9bd48b7a94;Timberland Ботинки;Цвет: коричневый. Сезон: зима.;men;adult;in stock;80;new;4899.00 TJS;;https://l.hayamm.com/product/E45F1EC5E3;https://l.hayamm.com/product/E45F1EC5E3;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E45F1EC5E3-0.jpg?v11-1796761095;Timberland;size: one size;Ботинки;E45F1EC5E3;E45F1EC5E3;4899 TJS;preorder;;https://l.hayamm.com/product/E45F1EC5E3;6449465241;HAYAMM
+d2fc9cba-e579-49a4-a604-7d3df8a99081;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;40;new;5749.00 TJS;;https://l.hayamm.com/product/C78F60DEC5;https://l.hayamm.com/product/C78F60DEC5;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C78F60DEC5-0.jpg?v11-1796761077;Timberland;size: one size;Ботинки;C78F60DEC5;C78F60DEC5;5749 TJS;preorder;;https://l.hayamm.com/product/C78F60DEC5;6449465241;HAYAMM
+79f285d5-ad42-48c7-9079-84b2bd5db552;Timberland Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;30;new;5799.00 TJS;;https://l.hayamm.com/product/D30B7A6F28;https://l.hayamm.com/product/D30B7A6F28;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/D30B7A6F28-0.jpg?v11-1796761068;Timberland;size: one size;Ботинки;D30B7A6F28;D30B7A6F28;5799 TJS;preorder;;https://l.hayamm.com/product/D30B7A6F28;6449465241;HAYAMM
+fbe1e748-207a-4a48-9013-2f0fcf5a950f;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;40;new;3949.00 TJS;;https://l.hayamm.com/product/C7A9F6A746;https://l.hayamm.com/product/C7A9F6A746;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C7A9F6A746-0.jpg?v11-1796761057;Timberland;size: one size;Ботинки;C7A9F6A746;C7A9F6A746;3949 TJS;preorder;;https://l.hayamm.com/product/C7A9F6A746;6449465241;HAYAMM
+1b7aa51c-f290-4b22-9338-5391a9e4cec4;Timberland Ботинки;Цвет: коричневый. Сезон: демисезон, зима.;men;adult;in stock;60;new;3999.00 TJS;;https://l.hayamm.com/product/078AEF22EF;https://l.hayamm.com/product/078AEF22EF;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/078AEF22EF-0.jpg?v11-1796761037;Timberland;size: one size;Ботинки;078AEF22EF;078AEF22EF;3999 TJS;preorder;;https://l.hayamm.com/product/078AEF22EF;6449465241;HAYAMM
+6a8015ac-c666-4064-a8f5-a21ceddf8c63;Timberland Ботинки;Цвет: коричневый. Сезон: зима, демисезон.;men;adult;in stock;80;new;5399.00 TJS;;https://l.hayamm.com/product/7F07FDFB1E;https://l.hayamm.com/product/7F07FDFB1E;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/7F07FDFB1E-0.jpg?v11-1796761026;Timberland;size: one size;Ботинки;7F07FDFB1E;7F07FDFB1E;5399 TJS;preorder;;https://l.hayamm.com/product/7F07FDFB1E;6449465241;HAYAMM
+6c6d64c2-c16a-4534-a7a3-77a89e0a80c9;Timberland Ботинки;Цвет: синий. Сезон: зима.;men;adult;in stock;30;new;3449.00 TJS;;https://l.hayamm.com/product/777D184F54;https://l.hayamm.com/product/777D184F54;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/777D184F54-0.jpg?v11-1796761017;Timberland;size: one size;Ботинки;777D184F54;777D184F54;3449 TJS;preorder;;https://l.hayamm.com/product/777D184F54;6449465241;HAYAMM
+308bb902-1828-4481-a6e0-cc69eb4390bc;Timberland Ботинки;Цвет: бежевый. Сезон: зима, демисезон.;men;adult;in stock;40;new;3249.00 TJS;;https://l.hayamm.com/product/57C2C831CB;https://l.hayamm.com/product/57C2C831CB;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/57C2C831CB-0.jpg?v11-1796761010;Timberland;size: one size;Ботинки;57C2C831CB;57C2C831CB;3249 TJS;preorder;;https://l.hayamm.com/product/57C2C831CB;6449465241;HAYAMM
+5613835f-070a-4f91-8582-b9a253fc1c94;Timberland Ботинки трекинговые;Цвет: коричневый. Сезон: демисезон, зима.;men;adult;in stock;20;new;3649.00 TJS;;https://l.hayamm.com/product/DC923B43D8;https://l.hayamm.com/product/DC923B43D8;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/DC923B43D8-0.jpg?v11-1796760998;Timberland;size: one size;Ботинки;DC923B43D8;DC923B43D8;3649 TJS;preorder;;https://l.hayamm.com/product/DC923B43D8;6449465241;HAYAMM
+4ddce0a3-8871-4587-b020-156ed3ba82e2;Timberland Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;20;new;3649.00 TJS;;https://l.hayamm.com/product/F897E783C3;https://l.hayamm.com/product/F897E783C3;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F897E783C3-0.jpg?v11-1796760980;Timberland;size: one size;Ботинки;F897E783C3;F897E783C3;3649 TJS;preorder;;https://l.hayamm.com/product/F897E783C3;6449465241;HAYAMM
+1a1b1fd4-2b9e-4428-accd-d5bc09a1a14f;Timberland Ботинки;Цвет: хаки. Сезон: демисезон.;men;adult;in stock;50;new;3349.00 TJS;;https://l.hayamm.com/product/83808ACE7A;https://l.hayamm.com/product/83808ACE7A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/83808ACE7A-0.jpg?v11-1796760972;Timberland;size: one size;Ботинки;83808ACE7A;83808ACE7A;3349 TJS;preorder;;https://l.hayamm.com/product/83808ACE7A;6449465241;HAYAMM
+64b04d51-781f-4b7b-b014-7b9bc57c922d;Tommy Hilfiger Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;40;new;3299.00 TJS;;https://l.hayamm.com/product/F1208895AF;https://l.hayamm.com/product/F1208895AF;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F1208895AF-0.jpg?v11-1796760964;Tommy Hilfiger;size: one size;Ботинки;F1208895AF;F1208895AF;3299 TJS;preorder;;https://l.hayamm.com/product/F1208895AF;6449465241;HAYAMM
+0fd6eebd-bbe6-44be-88bb-97ab33743902;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;60;new;2899.00 TJS;;https://l.hayamm.com/product/3D37FCC635;https://l.hayamm.com/product/3D37FCC635;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/3D37FCC635-0.jpg?v11-1796760955;Tommy Hilfiger;size: one size;Ботинки;3D37FCC635;3D37FCC635;2899 TJS;preorder;;https://l.hayamm.com/product/3D37FCC635;6449465241;HAYAMM
+602313bb-eaf9-409f-a451-0dc99d5d6efa;Timberland Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;30;new;2649.00 TJS;;https://l.hayamm.com/product/CC51583C26;https://l.hayamm.com/product/CC51583C26;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/CC51583C26-0.jpg?v11-1796760946;Timberland;size: one size;Ботинки;CC51583C26;CC51583C26;2649 TJS;preorder;;https://l.hayamm.com/product/CC51583C26;6449465241;HAYAMM
+e44037eb-17b5-4b8c-bbde-0a09a1e7d5ff;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: зима, демисезон.;men;adult;in stock;40;new;2749.00 TJS;;https://l.hayamm.com/product/E90720FAB9;https://l.hayamm.com/product/E90720FAB9;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E90720FAB9-0.jpg?v11-1796760936;Tommy Hilfiger;size: one size;Ботинки;E90720FAB9;E90720FAB9;2749 TJS;preorder;;https://l.hayamm.com/product/E90720FAB9;6449465241;HAYAMM
+3010a5ab-1c12-4941-962b-7f1bf6d3a1b8;Tommy Hilfiger Ботинки;Цвет: черный. Сезон: демисезон.;men;adult;in stock;40;new;3649.00 TJS;;https://l.hayamm.com/product/16C0A7F963;https://l.hayamm.com/product/16C0A7F963;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/16C0A7F963-0.jpg?v11-1796760927;Tommy Hilfiger;size: one size;Ботинки;16C0A7F963;16C0A7F963;3649 TJS;preorder;;https://l.hayamm.com/product/16C0A7F963;6449465241;HAYAMM
+974ee883-2f72-45aa-a028-cb38b4e04534;Fila Кроссовки трекинговые;Цвет: зеленый. Сезон: зима, демисезон.;men;adult;in stock;60;new;1099.00 TJS;;https://l.hayamm.com/product/F48D121A4B;https://l.hayamm.com/product/F48D121A4B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F48D121A4B-0.jpg?v11-1796760917;Fila;size: one size;Ботинки;F48D121A4B;F48D121A4B;1099 TJS;preorder;;https://l.hayamm.com/product/F48D121A4B;6449465241;HAYAMM
+b51191e3-b006-445c-8742-c5d9f4e9a06f;U.S. Polo Assn. Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;40;new;2349.00 TJS;;https://l.hayamm.com/product/B41D3154C5;https://l.hayamm.com/product/B41D3154C5;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/B41D3154C5-0.jpg?v11-1796760909;U.S. Polo Assn.;size: one size;Ботинки;B41D3154C5;B41D3154C5;2349 TJS;preorder;;https://l.hayamm.com/product/B41D3154C5;6449465241;HAYAMM
+182c6f85-e0f1-472b-83e4-48773a34cd6e;U.S. Polo Assn. Ботинки;Цвет: черный. Сезон: демисезон.;men;adult;in stock;40;new;2349.00 TJS;;https://l.hayamm.com/product/0F54369207;https://l.hayamm.com/product/0F54369207;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/0F54369207-0.jpg?v11-1796760900;U.S. Polo Assn.;size: one size;Ботинки;0F54369207;0F54369207;2349 TJS;preorder;;https://l.hayamm.com/product/0F54369207;6449465241;HAYAMM
+98e0756e-1916-4d39-ba64-337d4510ccda;Tommy Hilfiger Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;60;new;2949.00 TJS;;https://l.hayamm.com/product/51263B1A8A;https://l.hayamm.com/product/51263B1A8A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/51263B1A8A-0.jpg?v11-1796760890;Tommy Hilfiger;size: one size;Ботинки;51263B1A8A;51263B1A8A;2949 TJS;preorder;;https://l.hayamm.com/product/51263B1A8A;6449465241;HAYAMM
+2e7ae5df-26fc-4d03-9e3b-4d8f8e2df873;U.S. Polo Assn. Ботинки;Цвет: коричневый. Сезон: демисезон.;men;adult;in stock;20;new;2349.00 TJS;;https://l.hayamm.com/product/9B85252594;https://l.hayamm.com/product/9B85252594;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/9B85252594-0.jpg?v11-1796760882;U.S. Polo Assn.;size: one size;Ботинки;9B85252594;9B85252594;2349 TJS;preorder;;https://l.hayamm.com/product/9B85252594;6449465241;HAYAMM
 d8d83e44-25e1-4b19-83c8-4f60d3c64d85;U.S. Polo Assn. Свитшот;Цвет: бежевый.;men;adult;in stock;50;new;1549.00 TJS;;https://l.hayamm.com/product/54513A9FC3;https://l.hayamm.com/product/54513A9FC3;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/54513A9FC3-0.jpg?v11-1796760811;U.S. Polo Assn.;size: one size;Свитшоты;54513A9FC3;54513A9FC3;1549 TJS;preorder;;https://l.hayamm.com/product/54513A9FC3;6449465241;HAYAMM
 6787be59-70da-46e9-bd60-890cc0092e46;U.S. Polo Assn. Свитшот;Цвет: бежевый.;men;adult;in stock;40;new;1399.00 TJS;;https://l.hayamm.com/product/17742FF32C;https://l.hayamm.com/product/17742FF32C;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/17742FF32C-0.jpg?v11-1796760789;U.S. Polo Assn.;size: one size;Свитшоты;17742FF32C;17742FF32C;1399 TJS;preorder;;https://l.hayamm.com/product/17742FF32C;6449465241;HAYAMM
 b32e0b40-fc3d-48b5-98f4-bab273d90906;U.S. Polo Assn. Свитшот;Цвет: желтый.;men;adult;in stock;20;new;849.00 TJS;;https://l.hayamm.com/product/EEA7D0BF22;https://l.hayamm.com/product/EEA7D0BF22;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/EEA7D0BF22-0.jpg?v11-1796760755;U.S. Polo Assn.;size: one size;Свитшоты;EEA7D0BF22;EEA7D0BF22;849 TJS;preorder;;https://l.hayamm.com/product/EEA7D0BF22;6449465241;HAYAMM
@@ -455,13 +455,13 @@ deb4c7e8-9f19-4b83-8073-ba660375be3f;Boss Футболка;"Цвет: Белый
 f8838c1b-6365-4624-800e-c8a05b0dd684;Boss Поло;"Цвет: Белый
 Материал: 92% Хлопок 8% Эластан
 Производство: Бангладеш";men;adult;in stock;3;new;1799.00 TJS;;https://l.hayamm.com/product/91144231D7;https://l.hayamm.com/product/91144231D7;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/91144231D7-0.jpg?v11;Boss;size: one size;Поло;91144231D7;91144231D7;1799 TJS;;;https://l.hayamm.com/product/91144231D7;6449465241;HAYAMM
-de32636f-ed0a-4bba-96c9-497aa5164328;Calvin Klein Шапка;Откройте для себя мужскую шапку Calvin Klein FINE RIB BEANIE - элегантный и универсальный аксессуар, который идеально дополнит ваш зимний образ. Изготовленная из высококачественного материала, в состав которого входит 55% органического хлопка, 34% полиэстера, 8% шерсти и 3% кашемира, эта шапка обеспечивает исключительный комфорт и приятную на ощупь текстуру. Ребристый дизайн делает эту шапку не только стильной, но и практичной, сохраняя вашу голову в тепле в самые холодные дни;men;adult;in stock;7;new;899.00 TJS;;https://l.hayamm.com/product/DB8736DE87;https://l.hayamm.com/product/DB8736DE87;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/DB8736DE87-0.jpg?v11;Calvin Klein;size: one size;Шапки;DB8736DE87;DB8736DE87;899 TJS;;;https://l.hayamm.com/product/DB8736DE87;6449465241;HAYAMM
 8f0a5b9f-60cc-402f-8ec7-9a6bf5ae1523;Calvin Klein Шапка;Встречайте классическую черную мужскую шапку Calvin Klein COTTON RIB, которая станет незаменимым аксессуаром для вашего зимнего гардероба. Эта шапка, изготовленная из смеси 50% органического хлопка, 45% хлопковой ткани и 5% кашемира, обеспечивает идеальное сочетание комфорта и тепла. Ребристый дизайн не только придает модели стильный вид, но и обеспечивает плотную и удобную посадку. Эта шапка идеально подходит для холодных дней, ее можно носить во время прогулок по городу или для завершения повседневного образа. Яркий логотип Calvin Klein придает ей нотку сдержанной элегантности. Не упустите шанс добавить эту незаменимую вещь к своему зимнему образу.;men;adult;in stock;3;new;899.00 TJS;;https://l.hayamm.com/product/EF8CA31A5B;https://l.hayamm.com/product/EF8CA31A5B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/EF8CA31A5B-0.jpg?v11;Calvin Klein;size: one size;Шапки;EF8CA31A5B;EF8CA31A5B;899 TJS;;;https://l.hayamm.com/product/EF8CA31A5B;6449465241;HAYAMM
+de32636f-ed0a-4bba-96c9-497aa5164328;Calvin Klein Шапка;Откройте для себя мужскую шапку Calvin Klein FINE RIB BEANIE - элегантный и универсальный аксессуар, который идеально дополнит ваш зимний образ. Изготовленная из высококачественного материала, в состав которого входит 55% органического хлопка, 34% полиэстера, 8% шерсти и 3% кашемира, эта шапка обеспечивает исключительный комфорт и приятную на ощупь текстуру. Ребристый дизайн делает эту шапку не только стильной, но и практичной, сохраняя вашу голову в тепле в самые холодные дни;men;adult;in stock;7;new;899.00 TJS;;https://l.hayamm.com/product/DB8736DE87;https://l.hayamm.com/product/DB8736DE87;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/DB8736DE87-0.jpg?v11;Calvin Klein;size: one size;Шапки;DB8736DE87;DB8736DE87;899 TJS;;;https://l.hayamm.com/product/DB8736DE87;6449465241;HAYAMM
 24891532-d2ea-4799-bf52-679689e0bc4e;EA7 Ветровка;Откройте для себя куртку EA7, изготовленную из 100% технологичного полиамида, которая идеально подходит для спортивного и современного образа. Эта куртка создана для обеспечения комфорта и легкости, что делает ее идеальной для весенних и осенних дней. Застежка-молния спереди и высокий воротник обеспечивают надежную посадку, а вышитый логотип EA7 на груди придает модели особый стиль. Носите ее ежедневно или на досуге, легко сочетая с джинсами или повседневными брюками.;men;adult;in stock;1;new;2799.00 TJS;1999.00 TJS;https://l.hayamm.com/product/0FF8206733;https://l.hayamm.com/product/0FF8206733;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/0FF8206733-0.jpg?v11;EA7;size: one size;Куртки и ветровки;0FF8206733;0FF8206733;1999 TJS;;;https://l.hayamm.com/product/0FF8206733;6449465241;HAYAMM
 7b35baf9-ceb2-41d0-a659-cfa50da54b5d;Calvin Klein Шапка;Откройте для себя стильную мужскую шапку Calvin Klein, незаменимый аксессуар для вашего зимнего гардероба. Эта шапка, изготовленная из высококачественной смеси 45% альпаки, 30% полиамида и 25% шерсти, обеспечивает исключительный комфорт и теплую защиту от холода. Классический дизайн и ребристая текстура делают ее универсальной, идеально подходящей для повседневных или спортивных нарядов. Эта шапочка с ярким логотипом Calvin Klein не только функциональна, но и является символом стиля и качества. Независимо от того, наденете ли вы ее на прогулку по городу или в течение дня на свежем воздухе, этот аксессуар будет незаменим в этом сезоне.;unisex;adult;in stock;14;new;899.00 TJS;;https://l.hayamm.com/product/77E96DD1B8;https://l.hayamm.com/product/77E96DD1B8;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/77E96DD1B8-0.jpg?v11;Calvin Klein;size: one size;Шапки;77E96DD1B8;77E96DD1B8;899 TJS;;;https://l.hayamm.com/product/77E96DD1B8;6449465241;HAYAMM
-ce1b15b4-09a5-4f2e-ae92-6ccb24f504ca;Boss Поло;Обретите безупречный стиль с поло Hugo Boss. Модель из высококачественного хлопка гарантирует исключительный комфорт и свободу движений. Элегантный силуэт slim fit и вышитый логотип подчеркивают статус и безупречный вкус. Это идеальная основа для любого современного образа — от повседневного до делового-кэжуал.;men;adult;in stock;2;new;1299.00 TJS;;https://l.hayamm.com/product/F4AAE2B9BC;https://l.hayamm.com/product/F4AAE2B9BC;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F4AAE2B9BC-0.jpg?v11;Boss;size: one size;Поло;F4AAE2B9BC;F4AAE2B9BC;1299 TJS;;;https://l.hayamm.com/product/F4AAE2B9BC;6449465241;HAYAMM
-822a33a3-fc62-42b8-9742-1c127bb307d8;Boss Поло;Подчеркните свой безупречный стиль с классическим черным поло от Hugo Boss. Модель из premium хлопка обеспечивает максимальный комфорт и идеальную посадку по фигуре. Элегантный силуэт slim fit и узнаваемый вышитый логотип бренда говорят о вашем безупречном вкусе. Эта универсальная модель станет ключевым элементом как повседневного, так и более строгого гардероба.;men;adult;in stock;2;new;1299.00 TJS;;https://l.hayamm.com/product/91EB172A40;https://l.hayamm.com/product/91EB172A40;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/91EB172A40-0.jpg?v11;Boss;size: one size;Поло;91EB172A40;91EB172A40;1299 TJS;;;https://l.hayamm.com/product/91EB172A40;6449465241;HAYAMM
 2b5b434c-cb9e-475b-8811-650d60590ed0;Boss Футболка;Эта белая футболка из органического хлопка — идеальная основа любого образа. Расслабленный крой и классический круглый вырез гарантируют исключительный комфорт в течение всего дня. Нанесенный логотип добавляет модели современный и стильный акцент. Универсальность и экологичность делают эту футболку must-have для вашего гардероба.;men;adult;in stock;2;new;899.00 TJS;;https://l.hayamm.com/product/E89390C280;https://l.hayamm.com/product/E89390C280;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E89390C280-0.jpg?v11;Boss;size: one size;Футболки;E89390C280;E89390C280;899 TJS;;;https://l.hayamm.com/product/E89390C280;6449465241;HAYAMM
+822a33a3-fc62-42b8-9742-1c127bb307d8;Boss Поло;Подчеркните свой безупречный стиль с классическим черным поло от Hugo Boss. Модель из premium хлопка обеспечивает максимальный комфорт и идеальную посадку по фигуре. Элегантный силуэт slim fit и узнаваемый вышитый логотип бренда говорят о вашем безупречном вкусе. Эта универсальная модель станет ключевым элементом как повседневного, так и более строгого гардероба.;men;adult;in stock;2;new;1299.00 TJS;;https://l.hayamm.com/product/91EB172A40;https://l.hayamm.com/product/91EB172A40;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/91EB172A40-0.jpg?v11;Boss;size: one size;Поло;91EB172A40;91EB172A40;1299 TJS;;;https://l.hayamm.com/product/91EB172A40;6449465241;HAYAMM
+ce1b15b4-09a5-4f2e-ae92-6ccb24f504ca;Boss Поло;Обретите безупречный стиль с поло Hugo Boss. Модель из высококачественного хлопка гарантирует исключительный комфорт и свободу движений. Элегантный силуэт slim fit и вышитый логотип подчеркивают статус и безупречный вкус. Это идеальная основа для любого современного образа — от повседневного до делового-кэжуал.;men;adult;in stock;2;new;1299.00 TJS;;https://l.hayamm.com/product/F4AAE2B9BC;https://l.hayamm.com/product/F4AAE2B9BC;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F4AAE2B9BC-0.jpg?v11;Boss;size: one size;Поло;F4AAE2B9BC;F4AAE2B9BC;1299 TJS;;;https://l.hayamm.com/product/F4AAE2B9BC;6449465241;HAYAMM
 ab00baa0-ae31-457b-897d-a1859aae8747;Emporio Armani Футболка;Состав: Хлопок 100%;men;adult;in stock;1;new;799.00 TJS;;https://l.hayamm.com/product/15415C5BA0;https://l.hayamm.com/product/15415C5BA0;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/15415C5BA0-0.jpg?v11;Emporio Armani;size: one size;Футболки;15415C5BA0;15415C5BA0;799 TJS;;;https://l.hayamm.com/product/15415C5BA0;6449465241;HAYAMM
 6e6c25e2-0742-47e5-8329-c3053f09b253;Emporio Armani Кеды;Состав: Натуральная кожа 100%;men;adult;in stock;1;new;2499.00 TJS;;https://l.hayamm.com/product/0E9322B2CC;https://l.hayamm.com/product/0E9322B2CC;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/0E9322B2CC-0.jpg?v11;Emporio Armani;size: one size;Кеды;0E9322B2CC;0E9322B2CC;2499 TJS;;;https://l.hayamm.com/product/0E9322B2CC;6449465241;HAYAMM
 c09423e2-2c16-401e-8dc7-773a16f3567d;Emporio Armani AR60069;AR60069;women;adult;in stock;1;new;3349.00 TJS;;https://l.hayamm.com/product/EB4A41614E;https://l.hayamm.com/product/EB4A41614E;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/EB4A41614E-0.jpg?v11;Emporio Armani;size: one size;Наручные часы;EB4A41614E;EB4A41614E;3349 TJS;;;https://l.hayamm.com/product/EB4A41614E;6449465241;HAYAMM
@@ -511,12 +511,12 @@ b5116fe0-d410-40d3-8455-9d04e3fe3193;Fossil Machine FS4656;Повседневн�
 dfc88bb1-74ea-4760-b3cd-e244f23dedc6;BULOVA Sutton 96B402;Неподвластный времени дизайн и современная функциональность отличают этот новый мужской хронограф Bulova с 6 стрелками из коллекции Sutton. Изысканный серебристый корпус из нержавеющей стали, обработанный щеткой и полировкой, оснащен кнопками хронографа в классическом стиле и куполообразным минеральным стеклом. Привлекательный синий циферблат украшен нанесенными часовыми метками на круглой рифленой дорожке, люминесцентными часовой и минутной стрелками, а также индикацией даты. Хронограф может отсчитывать время до 12 часов с точностью до секунды. Идеально сочетается с коричневым ремешком из кожи крокодила и раскладывающейся застежкой из нержавеющей стали серебристого оттенка в тон. Эти новые мужские часы Bulova из коллекции Sutton позволят вам выглядеть наилучшим образом для любого случая.;men;adult;in stock;1;new;3349.00 TJS;;https://l.hayamm.com/product/CA1835382A;https://l.hayamm.com/product/CA1835382A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/CA1835382A-0.jpg?v11;BULOVA;size: one size;Наручные часы;CA1835382A;CA1835382A;3349 TJS;;;https://l.hayamm.com/product/CA1835382A;6449465241;HAYAMM
 719e7762-4995-46ef-a509-9e0385c447e6;BULOVA 96B403;Неподвластный времени дизайн и современная функциональность отличают этот новый мужской хронограф Bulova с 6 стрелками из коллекции Sutton. Изысканный серебристый корпус из нержавеющей стали, обработанный щеткой и полировкой, оснащен кнопками хронографа в классическом стиле и куполообразным минеральным стеклом. Элегантный черный циферблат украшен нанесенными часовыми метками на круглой рифленой дорожке, люминесцентными часовой и минутной стрелками, а также индикатором даты. Хронограф может отсчитывать время до 12 часов с точностью до секунды. Идеально сочетается с черным ремешком из кожи крокодила и раскладывающейся застежкой из нержавеющей стали серебристого оттенка в тон. Эти новые мужские часы Bulova из коллекции Sutton позволят вам выглядеть наилучшим образом для любого случая.;men;adult;in stock;1;new;3349.00 TJS;;https://l.hayamm.com/product/46C68C32E3;https://l.hayamm.com/product/46C68C32E3;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/46C68C32E3-0.jpg?v11;BULOVA;size: one size;Наручные часы;46C68C32E3;46C68C32E3;3349 TJS;;;https://l.hayamm.com/product/46C68C32E3;6449465241;HAYAMM
 f47d9e87-013e-4098-a750-db8ea3085edd;Fossil BQ2791;42-миллиметровые часы Easton с черным текстурированным циферблатом, механизмом с тремя стрелками и черным кожаным ремешком.;men;adult;in stock;1;new;2459.00 TJS;;https://l.hayamm.com/product/A8471AB19D;https://l.hayamm.com/product/A8471AB19D;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/A8471AB19D-0.jpg?v11;Fossil;size: one size;Наручные часы;A8471AB19D;A8471AB19D;2459 TJS;;;https://l.hayamm.com/product/A8471AB19D;6449465241;HAYAMM
-615de216-fef0-449b-84bf-19ca8e5b0c09;Tommy Hilfiger Футболки 3 шт.;Базовые футболки Tommy Hilfiger с коротким рукавом и круглым вырезом, представленные в удобном наборе из трех штук. Модель выполнена из мягкого регенерированного хлопка и украшена узнаваемым вышитым логотипом бренда. Классический прямой крой обеспечивает универсальность и комфорт в носке. Идеальный комплект для создания повседневных образов.;men;adult;in stock;2;new;899.00 TJS;;https://l.hayamm.com/product/D9D671460B;https://l.hayamm.com/product/D9D671460B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/D9D671460B-0.jpg?v11;Tommy Hilfiger;size: one size;Футболки;D9D671460B;D9D671460B;899 TJS;;;https://l.hayamm.com/product/D9D671460B;6449465241;HAYAMM
-cf2038b4-0a65-4835-91e9-b711ab6293aa;Tommy Hilfiger Футболка;Классическая белая футболка Tommy Hilfiger с коротким рукавом и круглым вырезом. Изготовлена из мягкого 100% органического хлопка для комфорта в носке. Узнаваемый вышитый логотип бренда на груди подчеркивает стиль. Универсальный базовый элемент гардероба, идеальный для повседневных образов.;men;adult;in stock;1;new;599.00 TJS;;https://l.hayamm.com/product/27AE67EC7D;https://l.hayamm.com/product/27AE67EC7D;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/27AE67EC7D-0.jpg?v11;Tommy Hilfiger;size: one size;Футболки;27AE67EC7D;27AE67EC7D;599 TJS;;;https://l.hayamm.com/product/27AE67EC7D;6449465241;HAYAMM
-3060c49a-a5b4-4801-a828-c509748e7f4a;Tommy Hilfiger Футболка;Классическая мужская футболка Tommy Hilfiger синего цвета с коротким рукавом и круглым вырезом. Изготовлена из мягкого материала на основе экологичного переработанного хлопка (95%). Узнаваемый вышитый логотип бренда добавляет стильный акцент. Универсальная базовая модель для повседневной носки.;men;adult;in stock;3;new;699.00 TJS;;https://l.hayamm.com/product/2074205823;https://l.hayamm.com/product/2074205823;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/2074205823-0.jpg?v11;Tommy Hilfiger;size: one size;Футболки;2074205823;2074205823;699 TJS;;;https://l.hayamm.com/product/2074205823;6449465241;HAYAMM
-fd428d28-1f99-4247-a8e0-55d61cbe543f;Tommy Hilfiger Футболки 3 шт.;Набор из трех классических черных мужских футболок Tommy Hilfiger с коротким рукавом и круглым вырезом. Изготовлены из мягкого хлопка (95%) с добавлением эластана (5%) для улучшенной посадки и комфорта. Каждая футболка украшена узнаваемым вышитым логотипом бренда. Универсальный базовый комплект для повседневной носки.;men;adult;in stock;4;new;899.00 TJS;;https://l.hayamm.com/product/F45A1E0199;https://l.hayamm.com/product/F45A1E0199;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F45A1E0199-0.jpg?v11;Tommy Hilfiger;size: one size;Футболки;F45A1E0199;F45A1E0199;899 TJS;;;https://l.hayamm.com/product/F45A1E0199;6449465241;HAYAMM
 92b07b45-188d-4d06-8284-cd6ca0f0d0ba;Boss Футболка;Классическая белая мужская футболка Hugo Boss с коротким рукавом и круглым вырезом. Изготовлена из мягкого органического хлопка для комфортной носки. Фирменный логотип бренда нанесен в виде принта, подчеркивая сдержанный стиль. Универсальный базовый элемент для делового и повседневного гардероба.;men;adult;in stock;1;new;799.00 TJS;;https://l.hayamm.com/product/C451745978;https://l.hayamm.com/product/C451745978;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C451745978-0.jpg?v11;Boss;size: one size;Футболки;C451745978;C451745978;799 TJS;;;https://l.hayamm.com/product/C451745978;6449465241;HAYAMM
+3060c49a-a5b4-4801-a828-c509748e7f4a;Tommy Hilfiger Футболка;Классическая мужская футболка Tommy Hilfiger синего цвета с коротким рукавом и круглым вырезом. Изготовлена из мягкого материала на основе экологичного переработанного хлопка (95%). Узнаваемый вышитый логотип бренда добавляет стильный акцент. Универсальная базовая модель для повседневной носки.;men;adult;in stock;3;new;699.00 TJS;;https://l.hayamm.com/product/2074205823;https://l.hayamm.com/product/2074205823;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/2074205823-0.jpg?v11;Tommy Hilfiger;size: one size;Футболки;2074205823;2074205823;699 TJS;;;https://l.hayamm.com/product/2074205823;6449465241;HAYAMM
 a9930e88-d9e3-4472-8bf7-556836029f79;Tommy Hilfiger Футболка;Новая must-have модель от Tommy Hilfiger — воплощение неподвластного времени стиля в сочетании с современной чувственностью. Эта футболка с коротким рукавом и классическим круглым вырезом украшена культовым принтом и логотипом бренда. Эта модная футболка, изготовленная из 95% переработанного хлопка, доставит вам удовольствие. Будь то в паре с джинсами для повседневного выхода в свет или под блейзером для создания эффектного образа, она станет незаменимым дополнением к любому гардеробу.;men;adult;in stock;2;new;599.00 TJS;;https://l.hayamm.com/product/4CD48A33DE;https://l.hayamm.com/product/4CD48A33DE;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/4CD48A33DE-0.jpg?v11;Tommy Hilfiger;size: one size;Футболки;4CD48A33DE;4CD48A33DE;599 TJS;;;https://l.hayamm.com/product/4CD48A33DE;6449465241;HAYAMM
+615de216-fef0-449b-84bf-19ca8e5b0c09;Tommy Hilfiger Футболки 3 шт.;Базовые футболки Tommy Hilfiger с коротким рукавом и круглым вырезом, представленные в удобном наборе из трех штук. Модель выполнена из мягкого регенерированного хлопка и украшена узнаваемым вышитым логотипом бренда. Классический прямой крой обеспечивает универсальность и комфорт в носке. Идеальный комплект для создания повседневных образов.;men;adult;in stock;2;new;899.00 TJS;;https://l.hayamm.com/product/D9D671460B;https://l.hayamm.com/product/D9D671460B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/D9D671460B-0.jpg?v11;Tommy Hilfiger;size: one size;Футболки;D9D671460B;D9D671460B;899 TJS;;;https://l.hayamm.com/product/D9D671460B;6449465241;HAYAMM
+fd428d28-1f99-4247-a8e0-55d61cbe543f;Tommy Hilfiger Футболки 3 шт.;Набор из трех классических черных мужских футболок Tommy Hilfiger с коротким рукавом и круглым вырезом. Изготовлены из мягкого хлопка (95%) с добавлением эластана (5%) для улучшенной посадки и комфорта. Каждая футболка украшена узнаваемым вышитым логотипом бренда. Универсальный базовый комплект для повседневной носки.;men;adult;in stock;4;new;899.00 TJS;;https://l.hayamm.com/product/F45A1E0199;https://l.hayamm.com/product/F45A1E0199;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/F45A1E0199-0.jpg?v11;Tommy Hilfiger;size: one size;Футболки;F45A1E0199;F45A1E0199;899 TJS;;;https://l.hayamm.com/product/F45A1E0199;6449465241;HAYAMM
+cf2038b4-0a65-4835-91e9-b711ab6293aa;Tommy Hilfiger Футболка;Классическая белая футболка Tommy Hilfiger с коротким рукавом и круглым вырезом. Изготовлена из мягкого 100% органического хлопка для комфорта в носке. Узнаваемый вышитый логотип бренда на груди подчеркивает стиль. Универсальный базовый элемент гардероба, идеальный для повседневных образов.;men;adult;in stock;1;new;599.00 TJS;;https://l.hayamm.com/product/27AE67EC7D;https://l.hayamm.com/product/27AE67EC7D;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/27AE67EC7D-0.jpg?v11;Tommy Hilfiger;size: one size;Футболки;27AE67EC7D;27AE67EC7D;599 TJS;;;https://l.hayamm.com/product/27AE67EC7D;6449465241;HAYAMM
 c923f18d-bb9f-4180-a8e9-bbcde41fcacc;Bonna Блюдце Grain;Блюдце Grain;unisex;adult;in stock;22;new;63.00 TJS;;https://l.hayamm.com/product/410CAEE33C;https://l.hayamm.com/product/410CAEE33C;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/410CAEE33C-0.jpg?v11;Bonna;size: one size;Блюдца;410CAEE33C;410CAEE33C;63 TJS;;;https://l.hayamm.com/product/410CAEE33C;6449465241;HAYAMM
 1fcd5a55-a2d1-4b0d-a70b-d580fe950c9c;Bonna Чашка чайная Grain 230мл;Объём: 0,23л. Коллекция фарфора Bonna выполнена из профессионального твердого фарфора теплого сливочного оттенка. На изделях вручную нанесен декор в виде кофейной крошки. Нанесение декора делается под глазурь, в следствие чего, все изделия можно мыть в посудомоечной машине. Фарфор Bonna отличается своей прочностью, устойчивостью к сколам и механическим воздействиям, что делает его идеальным для профессионального использования. Материал: фарфор.;unisex;adult;in stock;22;new;84.00 TJS;;https://l.hayamm.com/product/FE75E026B6;https://l.hayamm.com/product/FE75E026B6;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/FE75E026B6-0.jpg?v11;Bonna;size: one size;Чашки;FE75E026B6;FE75E026B6;84 TJS;;;https://l.hayamm.com/product/FE75E026B6;6449465241;HAYAMM
 ef6c5b66-8be7-4279-a80e-851b1128da56;Bonna Тарелка 21см;Тарелка 21см;unisex;adult;in stock;24;new;49.00 TJS;;https://l.hayamm.com/product/DE2D0D9445;https://l.hayamm.com/product/DE2D0D9445;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/DE2D0D9445-0.jpg?v11;Bonna;size: one size;Тарелки;DE2D0D9445;DE2D0D9445;49 TJS;;;https://l.hayamm.com/product/DE2D0D9445;6449465241;HAYAMM
@@ -536,17 +536,6 @@ f0453638-4cf9-4d2f-a3e4-ce110156cee8;Bonna Тарелка плоская Iris 23
 5e97991b-1d40-4214-bbc5-4acc3b95ff3b;Bonna Тарелка глубокая Sand Snell 23см;Тарелка глубокая Sand Snell 23см;unisex;adult;in stock;12;new;219.00 TJS;;https://l.hayamm.com/product/1AF00263D5;https://l.hayamm.com/product/1AF00263D5;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/1AF00263D5-0.jpg?v11;Bonna;size: one size;Тарелки;1AF00263D5;1AF00263D5;219 TJS;;;https://l.hayamm.com/product/1AF00263D5;6449465241;HAYAMM
 329f6bde-0795-497c-98e0-7c55b6ea4bcb;Bonna Тарелка Sand Snell 21см;Тарелка Sand Snell 21см;unisex;adult;in stock;12;new;115.00 TJS;;https://l.hayamm.com/product/BB4216FC39;https://l.hayamm.com/product/BB4216FC39;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/BB4216FC39-0.jpg?v11;Bonna;size: one size;Тарелки;BB4216FC39;BB4216FC39;115 TJS;;;https://l.hayamm.com/product/BB4216FC39;6449465241;HAYAMM
 2769c143-1626-411c-afb2-466255d59493;Bonna Тарелка Sand Snell 30см;Тарелка Sand Snell 30см;unisex;adult;in stock;12;new;270.00 TJS;;https://l.hayamm.com/product/C916F9817D;https://l.hayamm.com/product/C916F9817D;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C916F9817D-0.jpg?v11;Bonna;size: one size;Тарелки;C916F9817D;C916F9817D;270 TJS;;;https://l.hayamm.com/product/C916F9817D;6449465241;HAYAMM
-c75c411b-cb46-4570-9062-bd367d90c8dd;DeLonghi Фритюрница FH-2394;"Фритюрница Delonghi FH2394.BK позволяет готовить различные продукты во фритюре – картофель, мясо, закуски, выпечку. Данная модель характеризуется вместительной чашей с антипригарным керамическим покрытием и 4 режимами температуры с плавной регулировкой. Посредством электронного таймера можно устанавливать определенное время приготовления, а по завершению заданного времени прибор отключается автоматически. С помощью смотрового окна можно визуально контролировать степень готовности. Ножки на основании корпуса Delonghi FH2394.BK из нескользящего материала гарантируют устойчивое размещение прибора.
-
-Характеристики
-
-Основной цвет: черный
-Материал корпуса: пластик
-Нагревательный элемент: открытый
-Съемная чаша: есть
-Плавная регулировка температуры: есть
-Таймер: есть";unisex;adult;in stock;2;new;3800.00 TJS;;https://l.hayamm.com/product/B65C27B6C7;https://l.hayamm.com/product/B65C27B6C7;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/B65C27B6C7-0.jpg?v11;DeLonghi;size: one size;Фритюрницы;B65C27B6C7;B65C27B6C7;3800 TJS;;;https://l.hayamm.com/product/B65C27B6C7;6449465241;HAYAMM
-94e748d6-1eeb-4358-b810-9ca6121f7064;Bosch Мясорубка MFN-67450;Мясорубка MFN-67450;unisex;adult;in stock;2;new;3670.00 TJS;;https://l.hayamm.com/product/9E0F2B6B11;https://l.hayamm.com/product/9E0F2B6B11;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/9E0F2B6B11-0.jpg?v11;Bosch;size: one size;Мясорубки;9E0F2B6B11;9E0F2B6B11;3670 TJS;;;https://l.hayamm.com/product/9E0F2B6B11;6449465241;HAYAMM
 c4d87ebd-5753-4440-b55c-153fd03895a7;Bosch Блендер MSM-26230;"Блендер Bosch MSM 26230 в черном цвете сочетает в себе стиль и функциональность. В комплекте прилагается дополнительная погружная насадка из пластика для маленьких порций или соусов.
 
 Характеристики
@@ -559,6 +548,31 @@ c4d87ebd-5753-4440-b55c-153fd03895a7;Bosch Блендер MSM-26230;"Бленд�
 Измельчитель: есть
 Материал чаши измельчителя / кувшина: пластик
 Нож блендера: с 4 лезвиями QuattroBlade";unisex;adult;in stock;4;new;990.00 TJS;;https://l.hayamm.com/product/91557DEBD5;https://l.hayamm.com/product/91557DEBD5;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/91557DEBD5-0.jpg?v11;Bosch;size: one size;Миксеры, блендеры;91557DEBD5;91557DEBD5;990 TJS;;;https://l.hayamm.com/product/91557DEBD5;6449465241;HAYAMM
+94e748d6-1eeb-4358-b810-9ca6121f7064;Bosch Мясорубка MFN-67450;Мясорубка MFN-67450;unisex;adult;in stock;2;new;3670.00 TJS;;https://l.hayamm.com/product/9E0F2B6B11;https://l.hayamm.com/product/9E0F2B6B11;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/9E0F2B6B11-0.jpg?v11;Bosch;size: one size;Мясорубки;9E0F2B6B11;9E0F2B6B11;3670 TJS;;;https://l.hayamm.com/product/9E0F2B6B11;6449465241;HAYAMM
+c75c411b-cb46-4570-9062-bd367d90c8dd;DeLonghi Фритюрница FH-2394;"Фритюрница Delonghi FH2394.BK позволяет готовить различные продукты во фритюре – картофель, мясо, закуски, выпечку. Данная модель характеризуется вместительной чашей с антипригарным керамическим покрытием и 4 режимами температуры с плавной регулировкой. Посредством электронного таймера можно устанавливать определенное время приготовления, а по завершению заданного времени прибор отключается автоматически. С помощью смотрового окна можно визуально контролировать степень готовности. Ножки на основании корпуса Delonghi FH2394.BK из нескользящего материала гарантируют устойчивое размещение прибора.
+
+Характеристики
+
+Основной цвет: черный
+Материал корпуса: пластик
+Нагревательный элемент: открытый
+Съемная чаша: есть
+Плавная регулировка температуры: есть
+Таймер: есть";unisex;adult;in stock;2;new;3800.00 TJS;;https://l.hayamm.com/product/B65C27B6C7;https://l.hayamm.com/product/B65C27B6C7;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/B65C27B6C7-0.jpg?v11;DeLonghi;size: one size;Фритюрницы;B65C27B6C7;B65C27B6C7;3800 TJS;;;https://l.hayamm.com/product/B65C27B6C7;6449465241;HAYAMM
+519aeb36-ed84-4db9-b20c-e4983bd591e4;Philips Электрический чайник HD-9339;"Стеклянный чайник - легкий, 1,7 л
+
+Современный и долговечный
+Стеклянный чайник объемом 1,7 л отличается современным дизайном и оснащен удобным синим индикатором включения в основании чайника.
+
+Характеристики
+
+Основной материал: Стекло
+Емкость резервуара для воды: 1,7 л
+Мощность: 1850–2200 Вт
+Напряжение: 220—240 В
+Частота: 50–60 Гц
+Аккумулятор: Нет
+";unisex;adult;in stock;1;new;990.00 TJS;;https://l.hayamm.com/product/659A424121;https://l.hayamm.com/product/659A424121;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/659A424121-0.jpg?v11;Philips;size: one size;Электрические чайники;659A424121;659A424121;990 TJS;;;https://l.hayamm.com/product/659A424121;6449465241;HAYAMM
 5a5a31b4-1607-4b13-9086-bb80d3da53ad;Philips Блендер HR-2056;"
 Характеристики
 
@@ -572,27 +586,113 @@ c4d87ebd-5753-4440-b55c-153fd03895a7;Bosch Блендер MSM-26230;"Бленд�
 Особенности конструкции: нескользящие ножки, отверстие для ингредиентов, отсек для шнура
 Материал чаши: пластик
 ";unisex;adult;in stock;2;new;540.00 TJS;;https://l.hayamm.com/product/5538FD9D35;https://l.hayamm.com/product/5538FD9D35;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/5538FD9D35-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;5538FD9D35;5538FD9D35;540 TJS;;;https://l.hayamm.com/product/5538FD9D35;6449465241;HAYAMM
-b6d73715-d4b0-4648-8411-d3a42b00c8db;Philips Выпрямитель волос BHS-378;"StraightCare Essential
-Выпрямитель ThermoProtect
-
-Точные настройки и система ионизации: гладкие и блестящие волосы
-
-Создавайте укладку легко и быстро благодаря длинным пластинам с кератиновым покрытием, а также 6 температурным режимам. Заботьтесь о своих волосах с технологией ThermoProtect, предотвращающей перегревание, и обеспечивайте блеск волос с помощью системы ионизации.
+372a7467-8539-4e76-bee5-2aeef6264c67;Philips Фен для волос BHD-360;"Мощная сушка волос при меньшей температуре
+Насадка ThermoProtect с уникальной конструкцией смешивает теплый и холодный воздух для бережной сушки волос.
 
 Характеристики
 
+Насадка-концентратор: 14 мм
+Насадка: ThermoProtect
+Насадка-диффузор для придания объема: Да
 Длина шнура: 1,8м
-Напряжение: 110-240В
-Время нагрева: 30 сек.
-Тип регулировки температуры: Ползунок с LED-индикатором
-Длинные пластины: 28x100 мм
-Температурный диапазон: 160–230 °C
-Шнур на шарнире: Да
-Индикатор готовности к использованию: Да
-Материал пластин: Керамические пластины с кератиновым покрытием
-Петелька для подвешивания: Да
-Блокировка пластин: Да
-";unisex;adult;in stock;5;new;610.00 TJS;;https://l.hayamm.com/product/C8DC89EFA6;https://l.hayamm.com/product/C8DC89EFA6;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C8DC89EFA6-0.jpg?v11;Philips;size: one size;Выпрямители для волос;C8DC89EFA6;C8DC89EFA6;610 TJS;;;https://l.hayamm.com/product/C8DC89EFA6;6449465241;HAYAMM
+Напряжение: 220—240В
+Мощность: 2100 Вт
+Режимы температуры/скорости: 6
+Настройки: Режим холодного обдува
+";unisex;adult;in stock;2;new;670.00 TJS;;https://l.hayamm.com/product/763560500E;https://l.hayamm.com/product/763560500E;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/763560500E-0.jpg?v11;Philips;size: one size;Фены для волос;763560500E;763560500E;670 TJS;;;https://l.hayamm.com/product/763560500E;6449465241;HAYAMM
+0051948b-2764-46ae-95c7-dd705456d3b2;Philips Миксер HR-3745;"Мощное, эффективное смешивание для пышных пирогов
+
+Миксер Philips поможет в приготовлении вкусных воздушных кексов и другой выпечки для всей семьи. Благодаря конической насадке достигается более нежная и воздушная консистенция, а также обеспечивается быстрое смешивание. Мощный мотор 450 Вт позволяет легко замешивать даже самое густое тесто.
+
+Характеристики
+
+Основной материал: Пластик ABS
+Дополнительный материал: Металл
+Функции: взбивание, замешивание теста
+Отделение для хранения шнура: Да
+Индикатор емкости: Да
+Материал лезвия: Нержавеющая сталь
+Мощность: 450 Вт
+";unisex;adult;out of stock;1;new;960.00 TJS;;https://l.hayamm.com/product/0D2877E39A;https://l.hayamm.com/product/0D2877E39A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/0D2877E39A-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;0D2877E39A;0D2877E39A;960 TJS;;;https://l.hayamm.com/product/0D2877E39A;6449465241;HAYAMM
+e5dd151d-1c1f-4320-a3ed-fd7d298da218;Philips Блендер ручной HR-2657;"Viva Collection
+Погружной блендер с технологией ProMix
+
+Больше насадок – больше полезных блюд!
+Новые погружные блендеры из коллекции ProMix Viva с различными аксессуарами помогут вам разнообразить меню питательными блюдами.
+
+Характеристики
+
+Основной материал:Пластик
+Дополнительный материал: Металл
+Функции: смешивание, измельчение, взбивание, спиралайзер
+Длина шнура: 1,2m
+Технология: ProMix, SpeedTouch
+Ненагревающиеся ручки: Да
+Можно мыть в посудомоечной машине: Да
+Индикатор емкости: Да
+Материал кувшина: Пластик (SAN)
+Материал лезвия: Нержавеющая сталь
+Оборотов в минуту: 11 500
+";unisex;adult;in stock;1;new;1750.00 TJS;;https://l.hayamm.com/product/17784A2D35;https://l.hayamm.com/product/17784A2D35;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/17784A2D35-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;17784A2D35;17784A2D35;1750 TJS;;;https://l.hayamm.com/product/17784A2D35;6449465241;HAYAMM
+aac80c03-9f85-442d-8887-ddef2f29a8dc;Philips Миксер ручной HR-3740;"Мощное, эффективное смешивание для пышных пирогов
+
+Миксер Philips поможет в приготовлении вкусных воздушных кексов и другой выпечки для всей семьи. Благодаря конической насадке достигается более нежная и воздушная консистенция, а также обеспечивается быстрое смешивание. Мощный мотор 450 Вт позволяет легко замешивать даже самое густое тесто.
+
+Характеристики
+
+Основной материал: Пластик ABS 
+Длина шнура: 1,2м
+Материал кувшина: АБС-пластик
+Материал лезвия: Нержавеющая сталь
+Съемные лезвия: Да
+Мощность: 450 Вт
+Напряжение: 220–240 В
+Частота: 50/60 Гц
+Аккумулятор: Нет
+";unisex;adult;in stock;1;new;550.00 TJS;;https://l.hayamm.com/product/D3CE5B5C44;https://l.hayamm.com/product/D3CE5B5C44;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/D3CE5B5C44-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;D3CE5B5C44;D3CE5B5C44;550 TJS;;;https://l.hayamm.com/product/D3CE5B5C44;6449465241;HAYAMM
+42c503f8-a759-43ca-bfbd-661b95be3235;Philips Утюг DST-5040;"Создан для работы, день за днем
+
+Чтобы результаты глажения радовали вас день за днем, необходим надежный утюг. Этот высококачественный утюг с подошвой SteamGlide Plus, защищенной от царапин, и встроенной функцией очистки от накипи обеспечивает стабильную мощную подачу пара и долговечность.
+
+Характеристики
+
+Объем резервуара для воды: 320ml
+Название подошвы: SteamGlide Plus
+Возможность использования водопроводной воды: Да
+Система ""капля-стоп"": Да
+Устойчивое вертикальное положение: Да
+Большое отверстие для залива воды: Да
+Мощность: 2600W
+Паровой удар: 200g
+Постоянная подача пара: 45g/min
+Распыление воды: Да
+";unisex;adult;in stock;3;new;1020.00 TJS;;https://l.hayamm.com/product/5D1F2E1634;https://l.hayamm.com/product/5D1F2E1634;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/5D1F2E1634-0.jpg?v11;Philips;size: one size;Утюги;5D1F2E1634;5D1F2E1634;1020 TJS;;;https://l.hayamm.com/product/5D1F2E1634;6449465241;HAYAMM
+6a513cb3-7a53-488f-938a-b50683c951ab;Philips Блендер HR-2228;Блендер HR-2228;unisex;adult;in stock;2;new;1380.00 TJS;;https://l.hayamm.com/product/44DC7CF33C;https://l.hayamm.com/product/44DC7CF33C;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/44DC7CF33C-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;44DC7CF33C;44DC7CF33C;1380 TJS;;;https://l.hayamm.com/product/44DC7CF33C;6449465241;HAYAMM
+48764feb-202a-454c-a9d5-4bc1fedd4e2a;Philips Тостер HD-2637;"Характеристики
+
+Цвет товара: черный
+Мощность: 1050 Вт
+Количество отделений: 2
+Количество тостов: 2
+Тип управления: механическое
+Дополнительная информация: 7 степеней обжаривания; экстра-подъем тостов
+";unisex;adult;in stock;2;new;865.00 TJS;;https://l.hayamm.com/product/C9F517C8BE;https://l.hayamm.com/product/C9F517C8BE;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C9F517C8BE-0.jpg?v11;Philips;size: one size;Тостеры;C9F517C8BE;C9F517C8BE;865 TJS;;;https://l.hayamm.com/product/C9F517C8BE;6449465241;HAYAMM
+e1c20602-ccba-42c0-ad7e-f7f4fe360db6;Philips Блендер ручной HR-2531;"Ваше идеальное меню одним нажатием кнопки
+Нежные супы-пюре, воздушные соусы, однородные коктейли и смузи - все это возможно с блендерами Philips. Подберите подходящий вам стационарный или погружной блендер, исходя из ваших индивидуальных потребностей. И создавайте разнообразные блюда, которые оценят ваши близкие!
+";unisex;adult;in stock;1;new;575.00 TJS;;https://l.hayamm.com/product/728168E519;https://l.hayamm.com/product/728168E519;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/728168E519-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;728168E519;728168E519;575 TJS;;;https://l.hayamm.com/product/728168E519;6449465241;HAYAMM
+ac263c1e-ba92-4e7a-81b6-0f5003a0d326;Philips Эпилятор BRE-225;"Satinelle Essential
+Компактный эпилятор с питанием от сети
+
+Простая эпиляция
+Эпилятор Philips Satinelle сделает кожу ваших ног идеально гладкой надолго. Он бережно удаляет с корнем волоски длиной от 0,5 мм. Прибор оснащен эргономичной ручкой и головкой, которую можно промывать водой для гигиеничного использования
+
+Характеристики:
+
+Система эпиляции: Эпилирующие диски для бережной эпиляции
+Щеточка для чистки: Да
+Напряжение: 15 В
+Режимы: 2 режима скорости
+";unisex;adult;in stock;2;new;470.00 TJS;;https://l.hayamm.com/product/C392A6A168;https://l.hayamm.com/product/C392A6A168;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C392A6A168-0.jpg?v11;Philips;size: one size;Триммеры, эпиляторы;C392A6A168;C392A6A168;470 TJS;;;https://l.hayamm.com/product/C392A6A168;6449465241;HAYAMM
 6f5ddee6-3a3f-40bb-9d80-4f4519a3daa7;Philips Отпариватель GC-486;"На 20 % более мощный* с постоянной подачей пара 35 г/мин
 Отпариватель EasyTouch на 20 % мощнее* предыдущих моделей благодаря мощной постоянной подаче пара 35 г/мин, обеспечивающей избавление от складок всего за несколько движений
 
@@ -634,127 +734,6 @@ b6d73715-d4b0-4648-8411-d3a42b00c8db;Philips Выпрямитель волос B
 - Фильтр для воды AquaClean, тюбик со смазкой, мерная ложка, тестовая полоска для проверки жесткости воды
 
 ";unisex;adult;in stock;1;new;15000.00 TJS;;https://l.hayamm.com/product/D9E18AB08D;https://l.hayamm.com/product/D9E18AB08D;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/D9E18AB08D-0.jpg?v11;Philips;size: one size;Кофемашины;D9E18AB08D;D9E18AB08D;15000 TJS;;;https://l.hayamm.com/product/D9E18AB08D;6449465241;HAYAMM
-42c503f8-a759-43ca-bfbd-661b95be3235;Philips Утюг DST-5040;"Создан для работы, день за днем
-
-Чтобы результаты глажения радовали вас день за днем, необходим надежный утюг. Этот высококачественный утюг с подошвой SteamGlide Plus, защищенной от царапин, и встроенной функцией очистки от накипи обеспечивает стабильную мощную подачу пара и долговечность.
-
-Характеристики
-
-Объем резервуара для воды: 320ml
-Название подошвы: SteamGlide Plus
-Возможность использования водопроводной воды: Да
-Система ""капля-стоп"": Да
-Устойчивое вертикальное положение: Да
-Большое отверстие для залива воды: Да
-Мощность: 2600W
-Паровой удар: 200g
-Постоянная подача пара: 45g/min
-Распыление воды: Да
-";unisex;adult;in stock;3;new;1020.00 TJS;;https://l.hayamm.com/product/5D1F2E1634;https://l.hayamm.com/product/5D1F2E1634;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/5D1F2E1634-0.jpg?v11;Philips;size: one size;Утюги;5D1F2E1634;5D1F2E1634;1020 TJS;;;https://l.hayamm.com/product/5D1F2E1634;6449465241;HAYAMM
-48764feb-202a-454c-a9d5-4bc1fedd4e2a;Philips Тостер HD-2637;"Характеристики
-
-Цвет товара: черный
-Мощность: 1050 Вт
-Количество отделений: 2
-Количество тостов: 2
-Тип управления: механическое
-Дополнительная информация: 7 степеней обжаривания; экстра-подъем тостов
-";unisex;adult;in stock;2;new;865.00 TJS;;https://l.hayamm.com/product/C9F517C8BE;https://l.hayamm.com/product/C9F517C8BE;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C9F517C8BE-0.jpg?v11;Philips;size: one size;Тостеры;C9F517C8BE;C9F517C8BE;865 TJS;;;https://l.hayamm.com/product/C9F517C8BE;6449465241;HAYAMM
-e5dd151d-1c1f-4320-a3ed-fd7d298da218;Philips Блендер ручной HR-2657;"Viva Collection
-Погружной блендер с технологией ProMix
-
-Больше насадок – больше полезных блюд!
-Новые погружные блендеры из коллекции ProMix Viva с различными аксессуарами помогут вам разнообразить меню питательными блюдами.
-
-Характеристики
-
-Основной материал:Пластик
-Дополнительный материал: Металл
-Функции: смешивание, измельчение, взбивание, спиралайзер
-Длина шнура: 1,2m
-Технология: ProMix, SpeedTouch
-Ненагревающиеся ручки: Да
-Можно мыть в посудомоечной машине: Да
-Индикатор емкости: Да
-Материал кувшина: Пластик (SAN)
-Материал лезвия: Нержавеющая сталь
-Оборотов в минуту: 11 500
-";unisex;adult;in stock;1;new;1750.00 TJS;;https://l.hayamm.com/product/17784A2D35;https://l.hayamm.com/product/17784A2D35;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/17784A2D35-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;17784A2D35;17784A2D35;1750 TJS;;;https://l.hayamm.com/product/17784A2D35;6449465241;HAYAMM
-ac263c1e-ba92-4e7a-81b6-0f5003a0d326;Philips Эпилятор BRE-225;"Satinelle Essential
-Компактный эпилятор с питанием от сети
-
-Простая эпиляция
-Эпилятор Philips Satinelle сделает кожу ваших ног идеально гладкой надолго. Он бережно удаляет с корнем волоски длиной от 0,5 мм. Прибор оснащен эргономичной ручкой и головкой, которую можно промывать водой для гигиеничного использования
-
-Характеристики:
-
-Система эпиляции: Эпилирующие диски для бережной эпиляции
-Щеточка для чистки: Да
-Напряжение: 15 В
-Режимы: 2 режима скорости
-";unisex;adult;in stock;2;new;470.00 TJS;;https://l.hayamm.com/product/C392A6A168;https://l.hayamm.com/product/C392A6A168;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C392A6A168-0.jpg?v11;Philips;size: one size;Триммеры, эпиляторы;C392A6A168;C392A6A168;470 TJS;;;https://l.hayamm.com/product/C392A6A168;6449465241;HAYAMM
-2471d0ac-4152-476a-bdad-ccbfe3d0dcf2;Philips Электрический чайник HD-9318;"Электрочайник Philips HD9318/20 − это функциональный прибор, обладающий стильным дизайном и элементами, которые обеспечивают его комфортную эксплуатацию. Мощность прибора достигает 2200 Вт, что позволяет ему за считанные минуты доводить воду до состояния кипения. На одной из сторон корпуса предусмотрена шкала уровня воды, нанесенная на прозрачное вертикальное окошко. Дополнительно на шкале присутствует указание количества чашек, для приготовления которых будет достаточно воды, содержащейся в чайнике. Объем внутренней колбы соответствует 1.7 л.
-Конструкция Philips HD9318/20 предполагает закрытый элемент нагрева, что позволило производителю сделать плоское дно, защитив элемент от контакта с водой и образования накипи. Чайник представлен в черном пластиковом корпусе с удобным носиком. Гибкий нейлоновый фильтр, помещенный в носик, защищает от попадания накипи в чашку. Фильтр легко вынимается для очистки от скопления частиц накипи. От выкипания воды устройство защищает автоматическое отключение после закипания воды.
-
-Характеристики
-
-Объем: 1.7 л
-Мощность: 2200 Вт
-Материал корпуса: пластик
-Длина сетевого шнура: 0.75 м
-";unisex;adult;in stock;5;new;510.00 TJS;;https://l.hayamm.com/product/A048853020;https://l.hayamm.com/product/A048853020;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/A048853020-0.jpg?v11;Philips;size: one size;Электрические чайники;A048853020;A048853020;510 TJS;;;https://l.hayamm.com/product/A048853020;6449465241;HAYAMM
-0051948b-2764-46ae-95c7-dd705456d3b2;Philips Миксер HR-3745;"Мощное, эффективное смешивание для пышных пирогов
-
-Миксер Philips поможет в приготовлении вкусных воздушных кексов и другой выпечки для всей семьи. Благодаря конической насадке достигается более нежная и воздушная консистенция, а также обеспечивается быстрое смешивание. Мощный мотор 450 Вт позволяет легко замешивать даже самое густое тесто.
-
-Характеристики
-
-Основной материал: Пластик ABS
-Дополнительный материал: Металл
-Функции: взбивание, замешивание теста
-Отделение для хранения шнура: Да
-Индикатор емкости: Да
-Материал лезвия: Нержавеющая сталь
-Мощность: 450 Вт
-";unisex;adult;out of stock;1;new;960.00 TJS;;https://l.hayamm.com/product/0D2877E39A;https://l.hayamm.com/product/0D2877E39A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/0D2877E39A-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;0D2877E39A;0D2877E39A;960 TJS;;;https://l.hayamm.com/product/0D2877E39A;6449465241;HAYAMM
-09aaccba-0111-4a8f-b0cb-9cb085106003;Philips Мясорубка HR-2714;"Мясорубка Philips HR2714/30 порадует своего обладателя системой защиты двигателя от перегрузки, которая вовремя приостановит ее работу, тем самым исключив риск внезапного выхода из строя. Эта домашняя помощница может похвастаться высокой производительностью, ведь за 1 минуту ей под силу измельчить до однородной консистенции не менее 1.7 кг мяса.
-Модель Philips HR2714/30 хороша и тем, что с ее помощью вы без труда сможете натереть различные овощи, а также приготовить домашние аппетитные колбаски – для этого достаточно воспользоваться соответствующими насадками. Еще одно достоинство прибора – он позволит вам ежедневно наслаждаться витаминным свежевыжатым соком. На корпусе мясорубки предусмотрена прочная ручка для ее удобной транспортировки в необходимое место.
-
-Характеристики
-
-Материал корпуса: пластик
-Материал лотка: пластик
-Насадка для кеббе: да
-Насадка-соковыжималка: шнековая
-Комплектация: Загрузочный лоток, насадка-соковыжималка, насадка для кеббе, насадка для колбас х 2 шт., толкатель х 2 шт.
-";unisex;adult;in stock;1;new;2080.00 TJS;;https://l.hayamm.com/product/5D2F72B85F;https://l.hayamm.com/product/5D2F72B85F;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/5D2F72B85F-0.jpg?v11;Philips;size: one size;Мясорубки;5D2F72B85F;5D2F72B85F;2080 TJS;;;https://l.hayamm.com/product/5D2F72B85F;6449465241;HAYAMM
-519aeb36-ed84-4db9-b20c-e4983bd591e4;Philips Электрический чайник HD-9339;"Стеклянный чайник - легкий, 1,7 л
-
-Современный и долговечный
-Стеклянный чайник объемом 1,7 л отличается современным дизайном и оснащен удобным синим индикатором включения в основании чайника.
-
-Характеристики
-
-Основной материал: Стекло
-Емкость резервуара для воды: 1,7 л
-Мощность: 1850–2200 Вт
-Напряжение: 220—240 В
-Частота: 50–60 Гц
-Аккумулятор: Нет
-";unisex;adult;in stock;1;new;990.00 TJS;;https://l.hayamm.com/product/659A424121;https://l.hayamm.com/product/659A424121;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/659A424121-0.jpg?v11;Philips;size: one size;Электрические чайники;659A424121;659A424121;990 TJS;;;https://l.hayamm.com/product/659A424121;6449465241;HAYAMM
-e1c20602-ccba-42c0-ad7e-f7f4fe360db6;Philips Блендер ручной HR-2531;"Ваше идеальное меню одним нажатием кнопки
-Нежные супы-пюре, воздушные соусы, однородные коктейли и смузи - все это возможно с блендерами Philips. Подберите подходящий вам стационарный или погружной блендер, исходя из ваших индивидуальных потребностей. И создавайте разнообразные блюда, которые оценят ваши близкие!
-";unisex;adult;in stock;1;new;575.00 TJS;;https://l.hayamm.com/product/728168E519;https://l.hayamm.com/product/728168E519;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/728168E519-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;728168E519;728168E519;575 TJS;;;https://l.hayamm.com/product/728168E519;6449465241;HAYAMM
-6cf1d47a-29ae-49a7-a9c2-51f696a0dc63;Philips Триммер MG-5730;"Высокая точность и превосходный стайлинг
-
-Создайте неповторимый образ, используя этот универсальный триммер с 11 насадками для стрижки волос на голове, лице и теле. Лезвия DualCut гарантируют максимальную точность, а благодаря нескользящей прорезиненной ручке триммер удобно перемещать и легко держать в руке.
-
-Характеристики:
-
-Насадки для стайлинга: Металлический триммер, триммер для создания контура высокоточная бритва, триммер для носа и ушей, регулируемый гребень для бороды 3–7 мм, 2 гребня для щетины, 3 гребня для волос, 1 гребень для тела
-Режущая система: Технология DualCut
-Время работы: до 80 минут
-";unisex;adult;in stock;2;new;880.00 TJS;;https://l.hayamm.com/product/4A4C0998B2;https://l.hayamm.com/product/4A4C0998B2;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/4A4C0998B2-0.jpg?v11;Philips;size: one size;Триммеры, эпиляторы;4A4C0998B2;4A4C0998B2;880 TJS;;;https://l.hayamm.com/product/4A4C0998B2;6449465241;HAYAMM
 a71f0492-c34e-4cbe-aec7-09657cfd0732;Philips Кухонный комбайн HR-7778;"Рубите, нарезайте, шинкуйте, замешивайте, взбивайте и смешивайте
 
 Кухонный комбайн Philips серии 7000 — это универсальное решение для вашей кухни. Благодаря новой инновационной металлической насадке-крюку для теста, мощному мотору 1300 Вт и запрограммированной кнопке замешивания теста одним нажатием выпекать хлеб стало просто, как никогда. поможет в приготовлении вкусных воздушных кексов и другой выпечки для всей семьи. Благодаря конической насадке достигается более нежная и воздушная консистенция, а также обеспечивается быстрое смешивание. Мощный мотор 450 Вт позволяет легко замешивать даже самое густое тесто.
@@ -770,20 +749,16 @@ a71f0492-c34e-4cbe-aec7-09657cfd0732;Philips Кухонный комбайн HR-
 Длина шнура: 1m
 Технология: PowerChop
 ";unisex;adult;in stock;2;new;4400.00 TJS;;https://l.hayamm.com/product/52381B0BB2;https://l.hayamm.com/product/52381B0BB2;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/52381B0BB2-0.jpg?v11;Philips;size: one size;Комбайны;52381B0BB2;52381B0BB2;4400 TJS;;;https://l.hayamm.com/product/52381B0BB2;6449465241;HAYAMM
-372a7467-8539-4e76-bee5-2aeef6264c67;Philips Фен для волос BHD-360;"Мощная сушка волос при меньшей температуре
-Насадка ThermoProtect с уникальной конструкцией смешивает теплый и холодный воздух для бережной сушки волос.
+2471d0ac-4152-476a-bdad-ccbfe3d0dcf2;Philips Электрический чайник HD-9318;"Электрочайник Philips HD9318/20 − это функциональный прибор, обладающий стильным дизайном и элементами, которые обеспечивают его комфортную эксплуатацию. Мощность прибора достигает 2200 Вт, что позволяет ему за считанные минуты доводить воду до состояния кипения. На одной из сторон корпуса предусмотрена шкала уровня воды, нанесенная на прозрачное вертикальное окошко. Дополнительно на шкале присутствует указание количества чашек, для приготовления которых будет достаточно воды, содержащейся в чайнике. Объем внутренней колбы соответствует 1.7 л.
+Конструкция Philips HD9318/20 предполагает закрытый элемент нагрева, что позволило производителю сделать плоское дно, защитив элемент от контакта с водой и образования накипи. Чайник представлен в черном пластиковом корпусе с удобным носиком. Гибкий нейлоновый фильтр, помещенный в носик, защищает от попадания накипи в чашку. Фильтр легко вынимается для очистки от скопления частиц накипи. От выкипания воды устройство защищает автоматическое отключение после закипания воды.
 
 Характеристики
 
-Насадка-концентратор: 14 мм
-Насадка: ThermoProtect
-Насадка-диффузор для придания объема: Да
-Длина шнура: 1,8м
-Напряжение: 220—240В
-Мощность: 2100 Вт
-Режимы температуры/скорости: 6
-Настройки: Режим холодного обдува
-";unisex;adult;in stock;2;new;670.00 TJS;;https://l.hayamm.com/product/763560500E;https://l.hayamm.com/product/763560500E;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/763560500E-0.jpg?v11;Philips;size: one size;Фены для волос;763560500E;763560500E;670 TJS;;;https://l.hayamm.com/product/763560500E;6449465241;HAYAMM
+Объем: 1.7 л
+Мощность: 2200 Вт
+Материал корпуса: пластик
+Длина сетевого шнура: 0.75 м
+";unisex;adult;in stock;5;new;510.00 TJS;;https://l.hayamm.com/product/A048853020;https://l.hayamm.com/product/A048853020;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/A048853020-0.jpg?v11;Philips;size: one size;Электрические чайники;A048853020;A048853020;510 TJS;;;https://l.hayamm.com/product/A048853020;6449465241;HAYAMM
 23217836-3acc-4a76-817a-02b2b7aedc1b;Philips Электрический чайник HD-9350;"Daily Collection
 
 Прослужит долго
@@ -796,56 +771,48 @@ a71f0492-c34e-4cbe-aec7-09657cfd0732;Philips Кухонный комбайн HR-
 Длина шнура: 0,75  m
 Емкость: 1,7L
 ";unisex;adult;in stock;4;new;670.00 TJS;;https://l.hayamm.com/product/1A5AD30A04;https://l.hayamm.com/product/1A5AD30A04;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/1A5AD30A04-0.jpg?v11;Philips;size: one size;Электрические чайники;1A5AD30A04;1A5AD30A04;670 TJS;;;https://l.hayamm.com/product/1A5AD30A04;6449465241;HAYAMM
-6a513cb3-7a53-488f-938a-b50683c951ab;Philips Блендер HR-2228;Блендер HR-2228;unisex;adult;in stock;2;new;1380.00 TJS;;https://l.hayamm.com/product/44DC7CF33C;https://l.hayamm.com/product/44DC7CF33C;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/44DC7CF33C-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;44DC7CF33C;44DC7CF33C;1380 TJS;;;https://l.hayamm.com/product/44DC7CF33C;6449465241;HAYAMM
-aac80c03-9f85-442d-8887-ddef2f29a8dc;Philips Миксер ручной HR-3740;"Мощное, эффективное смешивание для пышных пирогов
+6cf1d47a-29ae-49a7-a9c2-51f696a0dc63;Philips Триммер MG-5730;"Высокая точность и превосходный стайлинг
 
-Миксер Philips поможет в приготовлении вкусных воздушных кексов и другой выпечки для всей семьи. Благодаря конической насадке достигается более нежная и воздушная консистенция, а также обеспечивается быстрое смешивание. Мощный мотор 450 Вт позволяет легко замешивать даже самое густое тесто.
+Создайте неповторимый образ, используя этот универсальный триммер с 11 насадками для стрижки волос на голове, лице и теле. Лезвия DualCut гарантируют максимальную точность, а благодаря нескользящей прорезиненной ручке триммер удобно перемещать и легко держать в руке.
+
+Характеристики:
+
+Насадки для стайлинга: Металлический триммер, триммер для создания контура высокоточная бритва, триммер для носа и ушей, регулируемый гребень для бороды 3–7 мм, 2 гребня для щетины, 3 гребня для волос, 1 гребень для тела
+Режущая система: Технология DualCut
+Время работы: до 80 минут
+";unisex;adult;in stock;2;new;880.00 TJS;;https://l.hayamm.com/product/4A4C0998B2;https://l.hayamm.com/product/4A4C0998B2;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/4A4C0998B2-0.jpg?v11;Philips;size: one size;Триммеры, эпиляторы;4A4C0998B2;4A4C0998B2;880 TJS;;;https://l.hayamm.com/product/4A4C0998B2;6449465241;HAYAMM
+b6d73715-d4b0-4648-8411-d3a42b00c8db;Philips Выпрямитель волос BHS-378;"StraightCare Essential
+Выпрямитель ThermoProtect
+
+Точные настройки и система ионизации: гладкие и блестящие волосы
+
+Создавайте укладку легко и быстро благодаря длинным пластинам с кератиновым покрытием, а также 6 температурным режимам. Заботьтесь о своих волосах с технологией ThermoProtect, предотвращающей перегревание, и обеспечивайте блеск волос с помощью системы ионизации.
 
 Характеристики
 
-Основной материал: Пластик ABS 
-Длина шнура: 1,2м
-Материал кувшина: АБС-пластик
-Материал лезвия: Нержавеющая сталь
-Съемные лезвия: Да
-Мощность: 450 Вт
-Напряжение: 220–240 В
-Частота: 50/60 Гц
-Аккумулятор: Нет
-";unisex;adult;in stock;1;new;550.00 TJS;;https://l.hayamm.com/product/D3CE5B5C44;https://l.hayamm.com/product/D3CE5B5C44;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/D3CE5B5C44-0.jpg?v11;Philips;size: one size;Миксеры, блендеры;D3CE5B5C44;D3CE5B5C44;550 TJS;;;https://l.hayamm.com/product/D3CE5B5C44;6449465241;HAYAMM
-6145da4e-e6ff-43cf-b540-98a20be6330b;Tefal Электрический чайник KO2601;"Функциональный и стильный электрочайник Tefal KO2601 белого цвета обладает довольно высокой мощностью (2150 Вт). Вода в нем закипает за считанные минуты и может долго оставаться горячей благодаря особенностям конструкции. В чайнике предусмотрена внутренняя колба из нержавеющей стали, заключенная в корпус из пластика, что обеспечивает «эффект термоса». При этом конструкция чайника довольно эргономичная, что делает его повседневное использование очень комфортным. Есть шкала уровня воды, чтобы точно заполнять чайник при необходимости.
+Длина шнура: 1,8м
+Напряжение: 110-240В
+Время нагрева: 30 сек.
+Тип регулировки температуры: Ползунок с LED-индикатором
+Длинные пластины: 28x100 мм
+Температурный диапазон: 160–230 °C
+Шнур на шарнире: Да
+Индикатор готовности к использованию: Да
+Материал пластин: Керамические пластины с кератиновым покрытием
+Петелька для подвешивания: Да
+Блокировка пластин: Да
+";unisex;adult;in stock;5;new;610.00 TJS;;https://l.hayamm.com/product/C8DC89EFA6;https://l.hayamm.com/product/C8DC89EFA6;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C8DC89EFA6-0.jpg?v11;Philips;size: one size;Выпрямители для волос;C8DC89EFA6;C8DC89EFA6;610 TJS;;;https://l.hayamm.com/product/C8DC89EFA6;6449465241;HAYAMM
+09aaccba-0111-4a8f-b0cb-9cb085106003;Philips Мясорубка HR-2714;"Мясорубка Philips HR2714/30 порадует своего обладателя системой защиты двигателя от перегрузки, которая вовремя приостановит ее работу, тем самым исключив риск внезапного выхода из строя. Эта домашняя помощница может похвастаться высокой производительностью, ведь за 1 минуту ей под силу измельчить до однородной консистенции не менее 1.7 кг мяса.
+Модель Philips HR2714/30 хороша и тем, что с ее помощью вы без труда сможете натереть различные овощи, а также приготовить домашние аппетитные колбаски – для этого достаточно воспользоваться соответствующими насадками. Еще одно достоинство прибора – он позволит вам ежедневно наслаждаться витаминным свежевыжатым соком. На корпусе мясорубки предусмотрена прочная ручка для ее удобной транспортировки в необходимое место.
 
-Характеристики:
+Характеристики
 
-Материал корпуса: Пластик
-Мощность: 2150 Вт
-Объем: 1.7 л
-Защита от ожогов: Двойные стенки";unisex;adult;in stock;5;new;730.00 TJS;;https://l.hayamm.com/product/CA3636BCE8;https://l.hayamm.com/product/CA3636BCE8;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/CA3636BCE8-0.jpg?v11;Tefal;size: one size;Электрические чайники;CA3636BCE8;CA3636BCE8;730 TJS;;;https://l.hayamm.com/product/CA3636BCE8;6449465241;HAYAMM
-3804c599-1e8b-4602-88ee-38a197eabc11;Tefal Отпариватель IT3420;Получите идеальный результат разглаживания на всех типах тканей с мощным отпаривателем для одежды Tefal Pro Style Care. Его сверхмощный пар до 42 г/мин легко и быстро разглаживает любые складки, а запатентованная система вертикальной поддержки Press & Steam от Tefal обеспечивает дополнительный комфорт в уходе за вещами. Откройте для себя надежный отпариватель, который идеально разгладит, освежит и продезинфицирует вашу одежду.;unisex;adult;in stock;2;new;5400.00 TJS;;https://l.hayamm.com/product/A2CA9D624B;https://l.hayamm.com/product/A2CA9D624B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/A2CA9D624B-0.jpg?v11;Tefal;size: one size;Отпариватели;A2CA9D624B;A2CA9D624B;5400 TJS;;;https://l.hayamm.com/product/A2CA9D624B;6449465241;HAYAMM
-4dd3a99e-2d48-4722-a948-b5ffc7d2eaa0;Tefal Фритюрница FF220040;"Побалуйте себя и близких действительно вкусной картошкой-фри вместе с фритюрницей Minifryer от Tefal. Корпус устройства выполнен из нержавеющей стали и имеет удобные ручки для переноски, а вместительная чаша имеет антипригарное покрытие, что предотвращает пригорание еды при приготовлении. С помощью специального смотрового окна в крышке устройства вы легко сможете наблюдать за процессом приготовления любимых блюд. А благодаря ее компактным размерам фритюрницу можно удобно хранить даже в небольшой кухне или брать с собой на дачу.
-
-Характеристики:
-
-Максимальный объем масла: 1 л
-Максимальный вес ингредиентов: 0.6 кг
-Окошко для контроля приготовления: Да
-Регулируемый термостат: Да
-Антипригарное покрытие чаши: Да
-Дополнительные аксессуары: Корзина для жарки";unisex;adult;in stock;2;new;1250.00 TJS;;https://l.hayamm.com/product/341723355A;https://l.hayamm.com/product/341723355A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/341723355A-0.jpg?v11;Tefal;size: one size;Фритюрницы;341723355A;341723355A;1250 TJS;;;https://l.hayamm.com/product/341723355A;6449465241;HAYAMM
-a5b703a1-8064-43ba-87ae-d7e7fc9c1d0a;Tefal Утюг с парогенератором GV9812;"Парогенератор TEFAL PRO EXPRESS VISION сочетает непревзойденную силу пара и смарт-дизайн для идеального результатата каждый раз. Умная LED-подсветка упрощает процесс глажения, вы увидите все складки на одежде даже при слабом освещении в комнате. Технология ультрамощного пара сделает процесс глажения максимально эффективным.
-
-Характеристики:
-
-Давление пара: 8,1 бар
-Резервуар для воды: 1,2 л
-Мощность: 2200 Вт
-Паровой удар: 700 г/мин
-Материал подошвы: Durilium Airglide Autoclean Ultra-thin
-Подача пара: 180 г/мин
-Фиксатор утюга: Да
-Умная LED-подсветка зоны глажения: Да
-Коллектор от накипи: Да
-";unisex;adult;in stock;2;new;5440.00 TJS;;https://l.hayamm.com/product/70F9A0EE57;https://l.hayamm.com/product/70F9A0EE57;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/70F9A0EE57-0.jpg?v11;Tefal;size: one size;Утюги;70F9A0EE57;70F9A0EE57;5440 TJS;;;https://l.hayamm.com/product/70F9A0EE57;6449465241;HAYAMM
+Материал корпуса: пластик
+Материал лотка: пластик
+Насадка для кеббе: да
+Насадка-соковыжималка: шнековая
+Комплектация: Загрузочный лоток, насадка-соковыжималка, насадка для кеббе, насадка для колбас х 2 шт., толкатель х 2 шт.
+";unisex;adult;in stock;1;new;2080.00 TJS;;https://l.hayamm.com/product/5D2F72B85F;https://l.hayamm.com/product/5D2F72B85F;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/5D2F72B85F-0.jpg?v11;Philips;size: one size;Мясорубки;5D2F72B85F;5D2F72B85F;2080 TJS;;;https://l.hayamm.com/product/5D2F72B85F;6449465241;HAYAMM
 ae6c7307-015f-4a40-a434-0e53070b857e;Tefal Электрический чайник KO6931;"Наслаждайтесь любимыми горячими напитками, приготовленными при правильной температуре, с современным электрическим чайником Tefal. Чайник выполнен в элегантном минималистичном дизайне и оснащен встроенным скрытым электронным дисплеем, который показывает температуру воды внутри чайника в режиме реального времени..
 
 Характеристики:
@@ -867,10 +834,42 @@ b22a49b4-403b-46f5-bf10-51a6752288c4;Tefal Утюг FV5715;"Утюг Easygliss P
 Система самоочистки
 Противокапельная система: Да";unisex;adult;in stock;1;new;850.00 TJS;;https://l.hayamm.com/product/BBF94FB0FD;https://l.hayamm.com/product/BBF94FB0FD;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/BBF94FB0FD-0.jpg?v11;Tefal;size: one size;Утюги;BBF94FB0FD;BBF94FB0FD;850 TJS;;;https://l.hayamm.com/product/BBF94FB0FD;6449465241;HAYAMM
 f8ad5e7d-fe6f-4e08-b6dd-a6c972cbcef5;Tefal Блендер MF815866;Блендер MF815866;unisex;adult;in stock;4;new;2350.00 TJS;;https://l.hayamm.com/product/BF47892D50;https://l.hayamm.com/product/BF47892D50;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/BF47892D50-0.jpg?v11;Tefal;size: one size;Миксеры, блендеры;BF47892D50;BF47892D50;2350 TJS;;;https://l.hayamm.com/product/BF47892D50;6449465241;HAYAMM
+3804c599-1e8b-4602-88ee-38a197eabc11;Tefal Отпариватель IT3420;Получите идеальный результат разглаживания на всех типах тканей с мощным отпаривателем для одежды Tefal Pro Style Care. Его сверхмощный пар до 42 г/мин легко и быстро разглаживает любые складки, а запатентованная система вертикальной поддержки Press & Steam от Tefal обеспечивает дополнительный комфорт в уходе за вещами. Откройте для себя надежный отпариватель, который идеально разгладит, освежит и продезинфицирует вашу одежду.;unisex;adult;in stock;2;new;5400.00 TJS;;https://l.hayamm.com/product/A2CA9D624B;https://l.hayamm.com/product/A2CA9D624B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/A2CA9D624B-0.jpg?v11;Tefal;size: one size;Отпариватели;A2CA9D624B;A2CA9D624B;5400 TJS;;;https://l.hayamm.com/product/A2CA9D624B;6449465241;HAYAMM
 accde4c7-ec88-4b26-b02b-16d39afdc949;Tefal Пылесос беспроводной TY6543;Беспроводной пылесос Tefal создан для того, чтобы дарить вам новый, приятный опыт эффективной уборки всей квартиры от пола до потолка. Мощный мотор сочетается с удобным, эргономичным и легким корпусом в ручном режиме, исключительной автономностью и высокоэффективной насадкой с LED подсветкой для глубокой очистки любых напольных покрытий. Пылесос позволяет легко и быстро добиться идеальной чистоты во всем доме.;unisex;adult;in stock;1;new;2380.00 TJS;;https://l.hayamm.com/product/45C4F53352;https://l.hayamm.com/product/45C4F53352;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/45C4F53352-0.jpg?v11;Tefal;size: one size;Пылесосы;45C4F53352;45C4F53352;2380 TJS;;;https://l.hayamm.com/product/45C4F53352;6449465241;HAYAMM
-0ea07e7f-6386-4d6b-a8c2-636cf404251d;Tefal Сковорода L23191;Сковорода L23191;unisex;adult;in stock;2;new;1100.00 TJS;;https://l.hayamm.com/product/E98859A32B;https://l.hayamm.com/product/E98859A32B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E98859A32B-0.jpg?v11;Tefal;size: one size;Сковороды;E98859A32B;E98859A32B;1100 TJS;;;https://l.hayamm.com/product/E98859A32B;6449465241;HAYAMM
+4dd3a99e-2d48-4722-a948-b5ffc7d2eaa0;Tefal Фритюрница FF220040;"Побалуйте себя и близких действительно вкусной картошкой-фри вместе с фритюрницей Minifryer от Tefal. Корпус устройства выполнен из нержавеющей стали и имеет удобные ручки для переноски, а вместительная чаша имеет антипригарное покрытие, что предотвращает пригорание еды при приготовлении. С помощью специального смотрового окна в крышке устройства вы легко сможете наблюдать за процессом приготовления любимых блюд. А благодаря ее компактным размерам фритюрницу можно удобно хранить даже в небольшой кухне или брать с собой на дачу.
+
+Характеристики:
+
+Максимальный объем масла: 1 л
+Максимальный вес ингредиентов: 0.6 кг
+Окошко для контроля приготовления: Да
+Регулируемый термостат: Да
+Антипригарное покрытие чаши: Да
+Дополнительные аксессуары: Корзина для жарки";unisex;adult;in stock;2;new;1250.00 TJS;;https://l.hayamm.com/product/341723355A;https://l.hayamm.com/product/341723355A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/341723355A-0.jpg?v11;Tefal;size: one size;Фритюрницы;341723355A;341723355A;1250 TJS;;;https://l.hayamm.com/product/341723355A;6449465241;HAYAMM
 4b01a131-3000-4177-9624-8a310e64feab;Tefal Рисоварка RK7401;Рисоварка RK7401;unisex;adult;in stock;2;new;1590.00 TJS;;https://l.hayamm.com/product/A68E8863A0;https://l.hayamm.com/product/A68E8863A0;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/A68E8863A0-0.jpg?v11;Tefal;size: one size;Рисоварки;A68E8863A0;A68E8863A0;1590 TJS;;;https://l.hayamm.com/product/A68E8863A0;6449465241;HAYAMM
-baebf71f-4d8e-403d-a0ac-7de2a51bb122;Kenwood Соковыжималка JEM02800W;Соковыжималка JEM02800W;unisex;adult;in stock;2;new;1500.00 TJS;;https://l.hayamm.com/product/CC7FC89DF4;https://l.hayamm.com/product/CC7FC89DF4;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/CC7FC89DF4-0.jpg?v11;Kenwood;size: one size;Соковыжималки;CC7FC89DF4;CC7FC89DF4;1500 TJS;;;https://l.hayamm.com/product/CC7FC89DF4;6449465241;HAYAMM
+a5b703a1-8064-43ba-87ae-d7e7fc9c1d0a;Tefal Утюг с парогенератором GV9812;"Парогенератор TEFAL PRO EXPRESS VISION сочетает непревзойденную силу пара и смарт-дизайн для идеального результатата каждый раз. Умная LED-подсветка упрощает процесс глажения, вы увидите все складки на одежде даже при слабом освещении в комнате. Технология ультрамощного пара сделает процесс глажения максимально эффективным.
+
+Характеристики:
+
+Давление пара: 8,1 бар
+Резервуар для воды: 1,2 л
+Мощность: 2200 Вт
+Паровой удар: 700 г/мин
+Материал подошвы: Durilium Airglide Autoclean Ultra-thin
+Подача пара: 180 г/мин
+Фиксатор утюга: Да
+Умная LED-подсветка зоны глажения: Да
+Коллектор от накипи: Да
+";unisex;adult;in stock;2;new;5440.00 TJS;;https://l.hayamm.com/product/70F9A0EE57;https://l.hayamm.com/product/70F9A0EE57;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/70F9A0EE57-0.jpg?v11;Tefal;size: one size;Утюги;70F9A0EE57;70F9A0EE57;5440 TJS;;;https://l.hayamm.com/product/70F9A0EE57;6449465241;HAYAMM
+0ea07e7f-6386-4d6b-a8c2-636cf404251d;Tefal Сковорода L23191;Сковорода L23191;unisex;adult;in stock;2;new;1100.00 TJS;;https://l.hayamm.com/product/E98859A32B;https://l.hayamm.com/product/E98859A32B;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/E98859A32B-0.jpg?v11;Tefal;size: one size;Сковороды;E98859A32B;E98859A32B;1100 TJS;;;https://l.hayamm.com/product/E98859A32B;6449465241;HAYAMM
+6145da4e-e6ff-43cf-b540-98a20be6330b;Tefal Электрический чайник KO2601;"Функциональный и стильный электрочайник Tefal KO2601 белого цвета обладает довольно высокой мощностью (2150 Вт). Вода в нем закипает за считанные минуты и может долго оставаться горячей благодаря особенностям конструкции. В чайнике предусмотрена внутренняя колба из нержавеющей стали, заключенная в корпус из пластика, что обеспечивает «эффект термоса». При этом конструкция чайника довольно эргономичная, что делает его повседневное использование очень комфортным. Есть шкала уровня воды, чтобы точно заполнять чайник при необходимости.
+
+Характеристики:
+
+Материал корпуса: Пластик
+Мощность: 2150 Вт
+Объем: 1.7 л
+Защита от ожогов: Двойные стенки";unisex;adult;in stock;5;new;730.00 TJS;;https://l.hayamm.com/product/CA3636BCE8;https://l.hayamm.com/product/CA3636BCE8;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/CA3636BCE8-0.jpg?v11;Tefal;size: one size;Электрические чайники;CA3636BCE8;CA3636BCE8;730 TJS;;;https://l.hayamm.com/product/CA3636BCE8;6449465241;HAYAMM
 28085f7d-95b2-4140-8155-de32f491deb8;Kenwood Электрический гриль HGM50;"Kenwood HGM50 со сменным грилем подходит для создания вкусных тостов для сэндвичей и приготовления шампуров или котлет для бургеров на гриле! Идеально подойдет для отдыха или повседневной готовки.
 
 Характеристики:
@@ -898,6 +897,7 @@ Kenwood Multipro Express Weigh+ — навигатор в мире кулина�
 Объем чаши: 3л
 Цвет: Серебристый
 ";unisex;adult;in stock;1;new;5850.00 TJS;;https://l.hayamm.com/product/410DCD35EB;https://l.hayamm.com/product/410DCD35EB;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/410DCD35EB-0.jpg?v11;Kenwood;size: one size;Комбайны;410DCD35EB;410DCD35EB;5850 TJS;;;https://l.hayamm.com/product/410DCD35EB;6449465241;HAYAMM
+baebf71f-4d8e-403d-a0ac-7de2a51bb122;Kenwood Соковыжималка JEM02800W;Соковыжималка JEM02800W;unisex;adult;in stock;2;new;1500.00 TJS;;https://l.hayamm.com/product/CC7FC89DF4;https://l.hayamm.com/product/CC7FC89DF4;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/CC7FC89DF4-0.jpg?v11;Kenwood;size: one size;Соковыжималки;CC7FC89DF4;CC7FC89DF4;1500 TJS;;;https://l.hayamm.com/product/CC7FC89DF4;6449465241;HAYAMM
 d5788ab6-ee51-4e28-9f81-eb45fd238f03;Kenwood Мясорубка MG510;"Комплектация
 Корпус мясорубки, Загрузочный блок, Шнек, Нож, Лоток, Толкатель, Решетка (3 в комплекте, диаметр отверстий 3мм, 4.5мм и 8 мм), Насадка для колбас, Насадка для кеббе, Миска для фарша/крышка, Руководство пользователя.
 
@@ -911,20 +911,6 @@ d5788ab6-ee51-4e28-9f81-eb45fd238f03;Kenwood Мясорубка MG510;"Комп�
 Цвет: Серый металлик
 
 ";unisex;adult;in stock;2;new;2070.00 TJS;;https://l.hayamm.com/product/6B647A5EBD;https://l.hayamm.com/product/6B647A5EBD;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/6B647A5EBD-0.jpg?v11;Kenwood;size: one size;Мясорубки;6B647A5EBD;6B647A5EBD;2070 TJS;;;https://l.hayamm.com/product/6B647A5EBD;6449465241;HAYAMM
-8d2ff69d-0f9e-4a68-91ac-638be14a4205;Braun Фен для волос HD 130;"Фен Satin Hair Style&Go. Путешествуйте со стилем. Этот складной дорожный фен легко упаковывается и по-настоящему компактен. Он дает свободу сушить и укладывать волосы в любое время и в любом месте. Два температурных режима позволяют добиваться отличных результатов без ущерба здоровью волос, а складная ручка делает фен экстракомпактным, удобным для хранения и перевозки, при этом не влияя на мощность фена.
-
-Характеристики:
-
-Количество скоростей:	1
-Система инфракрасного нагрева:	+
-Количество температурных режимов:	2
-Независимая регулировка режимов:	+
-
-Комплектация:
-
-Насадок в комплекте:	1
-Профессиональная насадка - концентратор:	+
-";unisex;adult;in stock;6;new;670.00 TJS;;https://l.hayamm.com/product/C6B03C4DCC;https://l.hayamm.com/product/C6B03C4DCC;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C6B03C4DCC-0.jpg?v11;Braun;size: one size;Фены для волос;C6B03C4DCC;C6B03C4DCC;670 TJS;;;https://l.hayamm.com/product/C6B03C4DCC;6449465241;HAYAMM
 0d05ef91-c55a-4f40-9f08-59a2bf479651;Braun Триммер универсальный MGK 5260;"Универсальные наборы для стайлинга обеспечивают полноценный уход за волосами на лице, голове и теле. До 10 функций в 1 приборе. Сверхострые металлические лезвия с неограниченным сроком службы позволяют достичь идеального результата с первого движения. Без защипываний и выдергиваний волос.
 Подстригайте волосы, установив нужную длину - 0,5-21мм благодаря 2 регулируемым гребням. 13 точных настроек длины. Мотор Autosensing обеспечивает постоянную скорость даже при обработке густых волос.
 
@@ -991,6 +977,20 @@ d5788ab6-ee51-4e28-9f81-eb45fd238f03;Kenwood Мясорубка MG510;"Комп�
 Большая круглая щетка 38 мм:	+
 Инструкция по эксплуатации:	+
 ";unisex;adult;in stock;3;new;1260.00 TJS;;https://l.hayamm.com/product/D86D35C84A;https://l.hayamm.com/product/D86D35C84A;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/D86D35C84A-0.jpg?v11;Braun;size: one size;Фены для волос;D86D35C84A;D86D35C84A;1260 TJS;;;https://l.hayamm.com/product/D86D35C84A;6449465241;HAYAMM
+8d2ff69d-0f9e-4a68-91ac-638be14a4205;Braun Фен для волос HD 130;"Фен Satin Hair Style&Go. Путешествуйте со стилем. Этот складной дорожный фен легко упаковывается и по-настоящему компактен. Он дает свободу сушить и укладывать волосы в любое время и в любом месте. Два температурных режима позволяют добиваться отличных результатов без ущерба здоровью волос, а складная ручка делает фен экстракомпактным, удобным для хранения и перевозки, при этом не влияя на мощность фена.
+
+Характеристики:
+
+Количество скоростей:	1
+Система инфракрасного нагрева:	+
+Количество температурных режимов:	2
+Независимая регулировка режимов:	+
+
+Комплектация:
+
+Насадок в комплекте:	1
+Профессиональная насадка - концентратор:	+
+";unisex;adult;in stock;6;new;670.00 TJS;;https://l.hayamm.com/product/C6B03C4DCC;https://l.hayamm.com/product/C6B03C4DCC;https://storage.googleapis.com/static.ququ.shop/img/product/600x866/C6B03C4DCC-0.jpg?v11;Braun;size: one size;Фены для волос;C6B03C4DCC;C6B03C4DCC;670 TJS;;;https://l.hayamm.com/product/C6B03C4DCC;6449465241;HAYAMM
 dd6a230b-3028-462c-ad34-db8a588b223f;Braun Миксер HM 1070;"Миксер Braun HM1070WH представляет собой домашнего ассистента, которому вы с легкостью доверите приготовление различных соусов, начинок, легких десертов и пышного теста. Представленная модель комплектуется 3-литровой чашей, выполненной на основе безопасного для здоровья пластика. Подовому материалу не свойственно выделение тех или иных соединений, а также воздействие на вкусовые свойства продуктов.
 Миксер Braun HM1070WH предлагает поварам возможность выбора среди 4 различных режимов. Чтобы взбить те или иные ингредиенты для омлета, запеканок, домашних сырников, не придется расходовать уйму времени – потребуется лишь установить насадку-венчик. Непрерывное вращение основной емкости способствует более тщательному и деликатному перемешиванию продуктов. Для значительного повышения мощности кухонного помощника достаточно активировать турборежим.
 
